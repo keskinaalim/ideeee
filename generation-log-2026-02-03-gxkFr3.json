@@ -1,0 +1,129 @@
+{
+  "exportDate": "2026-02-03T08:22:37.545Z",
+  "log": {
+    "meta": {
+      "version": "1.0.0"
+    },
+    "output": {
+      "duration": 15817,
+      "attemptCount": 11,
+      "workshopConflicts": {
+        "details": [],
+        "total": 0
+      },
+      "unplacedLessons": 0,
+      "conflictCount": 0,
+      "teacherConflicts": {
+        "details": [],
+        "total": 0
+      },
+      "placedLessons": 1130,
+      "distributionValidation": {
+        "mismatched": 26,
+        "matched": 310,
+        "noData": 0,
+        "totalMappings": 336
+      },
+      "dailyLimitExceeded": {
+        "classes": [],
+        "teachers": [
+          {
+            "teacherName": "NAZAN KAYA",
+            "limit": 7,
+            "hours": 8,
+            "day": "Pazartesi",
+            "teacherId": "teach-nazan-kaya"
+          },
+          {
+            "day": "Salı",
+            "teacherId": "teach-damla-metin-dogan",
+            "hours": 8,
+            "teacherName": "DAMLA METİN DOĞAN",
+            "limit": 7
+          }
+        ]
+      },
+      "completionRate": 100
+    },
+    "strategy": {
+      "successfulPlacements": [],
+      "dayDistribution": {
+        "Çarşamba": 260,
+        "Pazartesi": 260,
+        "Perşembe": 260,
+        "Salı": 260,
+        "Cuma": 260
+      },
+      "subjectPriority": [
+        "MÜZİK",
+        "DANS",
+        "BEDEN EĞİTİMİ",
+        "GÖRSEL",
+        "SATRANÇ",
+        "BİLİŞİM TEKNOLOJİLERİ",
+        "DÜŞÜNME BECERİLERİ",
+        "İSPANYOLCA / ALMANCA",
+        "KULÜP",
+        "SINIF ÖĞRETMENİ",
+        "Yemek",
+        "İNGİLİZCE",
+        "ÇİFT DİLLİ DERS",
+        "SERBEST OYUN",
+        "BAHÇE",
+        "ÇİFT DİLLİ DERSLER",
+        "BALE",
+        "MATEMATİK",
+        "LANG.SKILLS",
+        "TÜRKÇE"
+      ],
+      "periodDistribution": {
+        "1": 130,
+        "2": 130,
+        "3": 130,
+        "4": 130,
+        "5": 130,
+        "6": 130,
+        "7": 130,
+        "8": 130,
+        "9": 130,
+        "10": 130
+      },
+      "taskSortOrder": [
+        "MÜZİK",
+        "DANS",
+        "BEDEN EĞİTİMİ",
+        "GÖRSEL",
+        "SATRANÇ",
+        "BİLİŞİM TEKNOLOJİLERİ",
+        "DÜŞÜNME BECERİLERİ",
+        "İSPANYOLCA / ALMANCA",
+        "KULÜP",
+        "SINIF ÖĞRETMENİ",
+        "Yemek",
+        "İNGİLİZCE",
+        "ÇİFT DİLLİ DERS",
+        "SERBEST OYUN",
+        "BAHÇE",
+        "ÇİFT DİLLİ DERSLER",
+        "BALE",
+        "MATEMATİK",
+        "LANG.SKILLS",
+        "TÜRKÇE"
+      ],
+      "protectedSubjectsFirst": true
+    },
+    "createdAt": "2026-02-03T07:59:17.201Z",
+    "timestamp": "2026-02-03T07:59:17.000Z",
+    "input": {
+      "totalSubjects": 337,
+      "totalMappings": 336,
+      "totalClasses": 26,
+      "totalTeachers": 55,
+      "fixedSlotsCount": 20,
+      "levelDistribution": {},
+      "constraintsCount": 0
+    },
+    "success": true,
+    "id": "sUyGLmsqRyd1C8gxkFr3"
+  }
+}

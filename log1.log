@@ -1,0 +1,1036 @@
+ [TASK-GEN] İSPANYOLCA / ALMANCA | 5B | blockLength=2 | taskId=cls-5b-sub-5b-secmeli-yabanci-dil-ogretmeni-ispanyolca-almanca-teach-secmeli-yabanci-dil-ogretmeni-dist-0
+ [TASK-GEN] LANG.SKILLS | 5A | blockLength=2 | taskId=cls-5a-sub-5a-tugba-tekeli-langskills-teach-tugba-tekeli-dist-0
+ [TASK-GEN] LANG.SKILLS | 5A | blockLength=2 | taskId=cls-5a-sub-5a-tugba-tekeli-langskills-teach-tugba-tekeli-dist-1
+ [TASK-GEN] LANG.SKILLS | 5A | blockLength=2 | taskId=cls-5a-sub-5a-tugba-tekeli-langskills-teach-tugba-tekeli-dist-2
+ [TASK-GEN] LITERATURE | 5A | blockLength=2 | taskId=cls-5a-sub-5a-tom-how-literature-teach-tom-how-dist-0
+ [TASK-GEN] WRITING | 5A | blockLength=2 | taskId=cls-5a-sub-5a-tom-how-writing-teach-tom-how-dist-0
+ [TASK-GEN] ENGLISH ELECTIVE | 5A | blockLength=2 | taskId=cls-5a-sub-5a-english-elective-ogrt-english-elective-teach-english-elective-ogrt-dist-0
+ [TASK-GEN] TÜRKÇE | 5A | blockLength=2 | taskId=cls-5a-sub-5a-damla-metin-dogan-turkce-teach-damla-metin-dogan-dist-0
+ [TASK-GEN] TÜRKÇE | 5A | blockLength=2 | taskId=cls-5a-sub-5a-damla-metin-dogan-turkce-teach-damla-metin-dogan-dist-1
+ [TASK-GEN] TÜRKÇE | 5A | blockLength=2 | taskId=cls-5a-sub-5a-damla-metin-dogan-turkce-teach-damla-metin-dogan-dist-2
+ [TASK-GEN] MATEMATİK | 5A | blockLength=2 | taskId=cls-5a-sub-5a-sevcan-sahin-matematik-teach-sevcan-sahin-dist-0
+ [TASK-GEN] MATEMATİK | 5A | blockLength=2 | taskId=cls-5a-sub-5a-sevcan-sahin-matematik-teach-sevcan-sahin-dist-1
+ [TASK-GEN] FEN BİLİMLERİ | 5A | blockLength=2 | taskId=cls-5a-sub-5a-havva-ebru-mercan-fen-bilimleri-teach-havva-ebru-mercan-dist-0
+ [TASK-GEN] FEN BİLİMLERİ | 5A | blockLength=2 | taskId=cls-5a-sub-5a-havva-ebru-mercan-fen-bilimleri-teach-havva-ebru-mercan-dist-1
+ [TASK-GEN] SOSYAL BİLGİLER | 5A | blockLength=2 | taskId=cls-5a-sub-5a-candan-teoman-sosyal-bilgiler-teach-candan-teoman-dist-0
+ [TASK-GEN] GÖRSEL | 5A | blockLength=2 | taskId=cls-5a-sub-5a-sedef-aksakal-gorsel-teach-sedef-aksakal-dist-0
+ [TASK-GEN] BEDEN EĞİTİMİ | 5A | blockLength=2 | taskId=cls-5a-sub-5a-mehmet-uysal-beden-egitimi-teach-mehmet-uysal-dist-0
+ [TASK-GEN] BİLİŞİM TEKNOLOJİLERİ | 5A | blockLength=2 | taskId=cls-5a-sub-5a-alim-keskin-bilisim-teknolojileri-teach-alim-keskin-dist-0
+ [TASK-GEN] İSPANYOLCA / ALMANCA | 5A | blockLength=2 | taskId=cls-5a-sub-5a-secmeli-yabanci-dil-ogretmeni-ispanyolca-almanca-teach-secmeli-yabanci-dil-ogretmeni-dist-0
+ [TASK-GEN] TÜRKÇE | 4C | blockLength=2 | taskId=cls-4c-sub-4c-oyku-benli-turkce-teach-oyku-benli-dist-0
+ [TASK-GEN] TÜRKÇE | 4C | blockLength=2 | taskId=cls-4c-sub-4c-oyku-benli-turkce-teach-oyku-benli-dist-1
+ [TASK-GEN] TÜRKÇE | 4C | blockLength=2 | taskId=cls-4c-sub-4c-oyku-benli-turkce-teach-oyku-benli-dist-2
+ [TASK-GEN] TÜRKÇE | 4C | blockLength=2 | taskId=cls-4c-sub-4c-oyku-benli-turkce-teach-oyku-benli-dist-3
+ [TASK-GEN] MATEMATİK | 4C | blockLength=2 | taskId=cls-4c-sub-4c-oyku-benli-matematik-teach-oyku-benli-dist-0
+ [TASK-GEN] MATEMATİK | 4C | blockLength=2 | taskId=cls-4c-sub-4c-oyku-benli-matematik-teach-oyku-benli-dist-1
+ [TASK-GEN] FEN BİLİMLERİ | 4C | blockLength=2 | taskId=cls-4c-sub-4c-oyku-benli-fen-bilimleri-teach-oyku-benli-dist-0
+ [TASK-GEN] SOSYAL BİLGİLER | 4C | blockLength=2 | taskId=cls-4c-sub-4c-oyku-benli-sosyal-bilgiler-teach-oyku-benli-dist-0
+ [TASK-GEN] DİN/TRAFİK/İNSAN HAKLARI | 4C | blockLength=2 | taskId=cls-4c-sub-4c-oyku-benli-dintrafikinsan-haklari-teach-oyku-benli-dist-0
+ [TASK-GEN] LANG.SKILLS | 4C | blockLength=2 | taskId=cls-4c-sub-4c-elif-saracoglu-langskills-teach-elif-saracoglu-dist-0
+ [TASK-GEN] LANG.SKILLS | 4C | blockLength=2 | taskId=cls-4c-sub-4c-elif-saracoglu-langskills-teach-elif-saracoglu-dist-1
+ [TASK-GEN] LANG.SKILLS | 4C | blockLength=2 | taskId=cls-4c-sub-4c-elif-saracoglu-langskills-teach-elif-saracoglu-dist-2
+ [TASK-GEN] LANG.SKILLS | 4C | blockLength=2 | taskId=cls-4c-sub-4c-elif-saracoglu-langskills-teach-elif-saracoglu-dist-3
+ [TASK-GEN] LITERATURE | 4C | blockLength=2 | taskId=cls-4c-sub-4c-oya-balcik-literature-teach-oya-balcik-dist-0
+ [TASK-GEN] LITERATURE | 4C | blockLength=2 | taskId=cls-4c-sub-4c-oya-balcik-literature-teach-oya-balcik-dist-1
+ [TASK-GEN] GÖRSEL | 4C | blockLength=2 | taskId=cls-4c-sub-4c-ayse-seyda-soydamal-gorsel-teach-ayse-seyda-soydamal-dist-0
+ [TASK-GEN] BEDEN EĞİTİMİ | 4C | blockLength=2 | taskId=cls-4c-sub-4c-mehmet-uysal-beden-egitimi-teach-mehmet-uysal-dist-0
+ [TASK-GEN] İSPANYOLCA / ALMANCA | 4C | blockLength=2 | taskId=cls-4c-sub-4c-secmeli-yabanci-dil-ogretmeni-ispanyolca-almanca-teach-secmeli-yabanci-dil-ogretmeni-dist-0
+ [TASK-GEN] TÜRKÇE | 4B | blockLength=2 | taskId=cls-4b-sub-4b-serkan-sahin-turkce-teach-serkan-sahin-dist-0
+ [TASK-GEN] TÜRKÇE | 4B | blockLength=2 | taskId=cls-4b-sub-4b-serkan-sahin-turkce-teach-serkan-sahin-dist-1
+ [TASK-GEN] TÜRKÇE | 4B | blockLength=2 | taskId=cls-4b-sub-4b-serkan-sahin-turkce-teach-serkan-sahin-dist-2
+ [TASK-GEN] TÜRKÇE | 4B | blockLength=2 | taskId=cls-4b-sub-4b-serkan-sahin-turkce-teach-serkan-sahin-dist-3
+ [TASK-GEN] MATEMATİK | 4B | blockLength=2 | taskId=cls-4b-sub-4b-serkan-sahin-matematik-teach-serkan-sahin-dist-0
+ [TASK-GEN] MATEMATİK | 4B | blockLength=2 | taskId=cls-4b-sub-4b-serkan-sahin-matematik-teach-serkan-sahin-dist-1
+ [TASK-GEN] FEN BİLİMLERİ | 4B | blockLength=2 | taskId=cls-4b-sub-4b-serkan-sahin-fen-bilimleri-teach-serkan-sahin-dist-0
+ [TASK-GEN] SOSYAL BİLGİLER | 4B | blockLength=2 | taskId=cls-4b-sub-4b-serkan-sahin-sosyal-bilgiler-teach-serkan-sahin-dist-0
+ [TASK-GEN] DİN/TRAFİK/İNSAN HAKLARI | 4B | blockLength=2 | taskId=cls-4b-sub-4b-serkan-sahin-dintrafikinsan-haklari-teach-serkan-sahin-dist-0
+ [TASK-GEN] LANG.SKILLS | 4B | blockLength=2 | taskId=cls-4b-sub-4b-elif-saracoglu-langskills-teach-elif-saracoglu-dist-0
+ [TASK-GEN] LANG.SKILLS | 4B | blockLength=2 | taskId=cls-4b-sub-4b-elif-saracoglu-langskills-teach-elif-saracoglu-dist-1
+ [TASK-GEN] LANG.SKILLS | 4B | blockLength=2 | taskId=cls-4b-sub-4b-elif-saracoglu-langskills-teach-elif-saracoglu-dist-2
+ [TASK-GEN] LANG.SKILLS | 4B | blockLength=2 | taskId=cls-4b-sub-4b-elif-saracoglu-langskills-teach-elif-saracoglu-dist-3
+ [TASK-GEN] LITERATURE | 4B | blockLength=2 | taskId=cls-4b-sub-4b-oya-balcik-literature-teach-oya-balcik-dist-0
+ [TASK-GEN] LITERATURE | 4B | blockLength=2 | taskId=cls-4b-sub-4b-oya-balcik-literature-teach-oya-balcik-dist-1
+ [TASK-GEN] GÖRSEL | 4B | blockLength=2 | taskId=cls-4b-sub-4b-ayse-seyda-soydamal-gorsel-teach-ayse-seyda-soydamal-dist-0
+ [TASK-GEN] BEDEN EĞİTİMİ | 4B | blockLength=2 | taskId=cls-4b-sub-4b-mehmet-uysal-beden-egitimi-teach-mehmet-uysal-dist-0
+ [TASK-GEN] İSPANYOLCA / ALMANCA | 4B | blockLength=2 | taskId=cls-4b-sub-4b-secmeli-yabanci-dil-ogretmeni-ispanyolca-almanca-teach-secmeli-yabanci-dil-ogretmeni-dist-0
+ [TASK-GEN] TÜRKÇE | 4A | blockLength=2 | taskId=cls-4a-sub-4a-ayse-senol-turkce-teach-ayse-senol-dist-0
+ [TASK-GEN] TÜRKÇE | 4A | blockLength=2 | taskId=cls-4a-sub-4a-ayse-senol-turkce-teach-ayse-senol-dist-1
+ [TASK-GEN] TÜRKÇE | 4A | blockLength=2 | taskId=cls-4a-sub-4a-ayse-senol-turkce-teach-ayse-senol-dist-2
+ [TASK-GEN] TÜRKÇE | 4A | blockLength=2 | taskId=cls-4a-sub-4a-ayse-senol-turkce-teach-ayse-senol-dist-3
+ [TASK-GEN] MATEMATİK | 4A | blockLength=2 | taskId=cls-4a-sub-4a-ayse-senol-matematik-teach-ayse-senol-dist-0
+ [TASK-GEN] MATEMATİK | 4A | blockLength=2 | taskId=cls-4a-sub-4a-ayse-senol-matematik-teach-ayse-senol-dist-1
+ [TASK-GEN] FEN BİLİMLERİ | 4A | blockLength=2 | taskId=cls-4a-sub-4a-ayse-senol-fen-bilimleri-teach-ayse-senol-dist-0
+ [TASK-GEN] SOSYAL BİLGİLER | 4A | blockLength=2 | taskId=cls-4a-sub-4a-ayse-senol-sosyal-bilgiler-teach-ayse-senol-dist-0
+ [TASK-GEN] DİN/TRAFİK/İNSAN HAKLARI | 4A | blockLength=2 | taskId=cls-4a-sub-4a-ayse-senol-dintrafikinsan-haklari-teach-ayse-senol-dist-0
+ [TASK-GEN] LANG.SKILLS | 4A | blockLength=2 | taskId=cls-4a-sub-4a-didem-topcu-langskills-teach-didem-topcu-dist-0
+ [TASK-GEN] LANG.SKILLS | 4A | blockLength=2 | taskId=cls-4a-sub-4a-didem-topcu-langskills-teach-didem-topcu-dist-1
+ [TASK-GEN] LANG.SKILLS | 4A | blockLength=2 | taskId=cls-4a-sub-4a-didem-topcu-langskills-teach-didem-topcu-dist-2
+ [TASK-GEN] LANG.SKILLS | 4A | blockLength=2 | taskId=cls-4a-sub-4a-didem-topcu-langskills-teach-didem-topcu-dist-3
+ [TASK-GEN] LITERATURE | 4A | blockLength=2 | taskId=cls-4a-sub-4a-oya-balcik-literature-teach-oya-balcik-dist-0
+ [TASK-GEN] LITERATURE | 4A | blockLength=2 | taskId=cls-4a-sub-4a-oya-balcik-literature-teach-oya-balcik-dist-1
+ [TASK-GEN] GÖRSEL | 4A | blockLength=2 | taskId=cls-4a-sub-4a-ayse-seyda-soydamal-gorsel-teach-ayse-seyda-soydamal-dist-0
+ [TASK-GEN] BEDEN EĞİTİMİ | 4A | blockLength=2 | taskId=cls-4a-sub-4a-mehmet-uysal-beden-egitimi-teach-mehmet-uysal-dist-0
+ [TASK-GEN] İSPANYOLCA / ALMANCA | 4A | blockLength=2 | taskId=cls-4a-sub-4a-secmeli-yabanci-dil-ogretmeni-ispanyolca-almanca-teach-secmeli-yabanci-dil-ogretmeni-dist-0
+ [TASK-GEN] İNGİLİZCE | 3B | blockLength=2 | taskId=cls-3b-sub-3b-didem-topcu-ingilizce-teach-didem-topcu-dist-0
+ [TASK-GEN] İNGİLİZCE | 3B | blockLength=2 | taskId=cls-3b-sub-3b-didem-topcu-ingilizce-teach-didem-topcu-dist-1
+ [TASK-GEN] İNGİLİZCE | 3B | blockLength=2 | taskId=cls-3b-sub-3b-didem-topcu-ingilizce-teach-didem-topcu-dist-2
+ [TASK-GEN] İNGİLİZCE | 3B | blockLength=2 | taskId=cls-3b-sub-3b-didem-topcu-ingilizce-teach-didem-topcu-dist-3
+ [TASK-GEN] ENGLISH ELECTIVE | 3B | blockLength=2 | taskId=cls-3b-sub-3b-simge-tasdemir-english-elective-teach-simge-tasdemir-dist-0
+ [TASK-GEN] ENGLISH ELECTIVE | 3B | blockLength=2 | taskId=cls-3b-sub-3b-simge-tasdemir-english-elective-teach-simge-tasdemir-dist-1
+ [TASK-GEN] GÖRSEL | 3B | blockLength=2 | taskId=cls-3b-sub-3b-ayse-seyda-soydamal-gorsel-teach-ayse-seyda-soydamal-dist-0
+ [TASK-GEN] MÜZİK | 3B | blockLength=2 | taskId=cls-3b-sub-3b-ibrahim-guler-muzik-teach-ibrahim-guler-dist-0
+ [TASK-GEN] BEDEN EĞİTİMİ | 3B | blockLength=2 | taskId=cls-3b-sub-3b-elif-akarsu-beden-egitimi-teach-elif-akarsu-dist-0
+ [TASK-GEN] TÜRKÇE | 3B | blockLength=2 | taskId=cls-3b-sub-3b-berna-kafali-turkce-teach-berna-kafali-dist-0
+ [TASK-GEN] TÜRKÇE | 3B | blockLength=2 | taskId=cls-3b-sub-3b-berna-kafali-turkce-teach-berna-kafali-dist-1
+ [TASK-GEN] TÜRKÇE | 3B | blockLength=2 | taskId=cls-3b-sub-3b-berna-kafali-turkce-teach-berna-kafali-dist-2
+ [TASK-GEN] TÜRKÇE | 3B | blockLength=2 | taskId=cls-3b-sub-3b-berna-kafali-turkce-teach-berna-kafali-dist-3
+ [TASK-GEN] TÜRKÇE | 3B | blockLength=2 | taskId=cls-3b-sub-3b-berna-kafali-turkce-teach-berna-kafali-dist-4
+ [TASK-GEN] MATEMATİK | 3B | blockLength=2 | taskId=cls-3b-sub-3b-berna-kafali-matematik-teach-berna-kafali-dist-0
+ [TASK-GEN] MATEMATİK | 3B | blockLength=2 | taskId=cls-3b-sub-3b-berna-kafali-matematik-teach-berna-kafali-dist-1
+ [TASK-GEN] HAYAT BİLGİSİ | 3B | blockLength=2 | taskId=cls-3b-sub-3b-berna-kafali-hayat-bilgisi-teach-berna-kafali-dist-0
+ [TASK-GEN] FEN BİLİMLERİ | 3B | blockLength=2 | taskId=cls-3b-sub-3b-berna-kafali-fen-bilimleri-teach-berna-kafali-dist-0
+ [TASK-GEN] TÜRKÇE | 3A | blockLength=2 | taskId=cls-3a-sub-3a-gamze-kalipci-yilmaz-turkce-teach-gamze-kalipci-yilmaz-dist-0
+ [TASK-GEN] TÜRKÇE | 3A | blockLength=2 | taskId=cls-3a-sub-3a-gamze-kalipci-yilmaz-turkce-teach-gamze-kalipci-yilmaz-dist-1
+ [TASK-GEN] TÜRKÇE | 3A | blockLength=2 | taskId=cls-3a-sub-3a-gamze-kalipci-yilmaz-turkce-teach-gamze-kalipci-yilmaz-dist-2
+ [TASK-GEN] TÜRKÇE | 3A | blockLength=2 | taskId=cls-3a-sub-3a-gamze-kalipci-yilmaz-turkce-teach-gamze-kalipci-yilmaz-dist-3
+ [TASK-GEN] TÜRKÇE | 3A | blockLength=2 | taskId=cls-3a-sub-3a-gamze-kalipci-yilmaz-turkce-teach-gamze-kalipci-yilmaz-dist-4
+ [TASK-GEN] MATEMATİK | 3A | blockLength=2 | taskId=cls-3a-sub-3a-gamze-kalipci-yilmaz-matematik-teach-gamze-kalipci-yilmaz-dist-0
+ [TASK-GEN] MATEMATİK | 3A | blockLength=2 | taskId=cls-3a-sub-3a-gamze-kalipci-yilmaz-matematik-teach-gamze-kalipci-yilmaz-dist-1
+ [TASK-GEN] HAYAT BİLGİSİ | 3A | blockLength=2 | taskId=cls-3a-sub-3a-gamze-kalipci-yilmaz-hayat-bilgisi-teach-gamze-kalipci-yilmaz-dist-0
+ [TASK-GEN] FEN BİLİMLERİ | 3A | blockLength=2 | taskId=cls-3a-sub-3a-gamze-kalipci-yilmaz-fen-bilimleri-teach-gamze-kalipci-yilmaz-dist-0
+ [TASK-GEN] İNGİLİZCE | 3A | blockLength=2 | taskId=cls-3a-sub-3a-didem-topcu-ingilizce-teach-didem-topcu-dist-0
+ [TASK-GEN] İNGİLİZCE | 3A | blockLength=2 | taskId=cls-3a-sub-3a-didem-topcu-ingilizce-teach-didem-topcu-dist-1
+ [TASK-GEN] İNGİLİZCE | 3A | blockLength=2 | taskId=cls-3a-sub-3a-didem-topcu-ingilizce-teach-didem-topcu-dist-2
+ [TASK-GEN] İNGİLİZCE | 3A | blockLength=2 | taskId=cls-3a-sub-3a-didem-topcu-ingilizce-teach-didem-topcu-dist-3
+ [TASK-GEN] ENGLISH ELECTIVE | 3A | blockLength=2 | taskId=cls-3a-sub-3a-simge-tasdemir-english-elective-teach-simge-tasdemir-dist-0
+ [TASK-GEN] ENGLISH ELECTIVE | 3A | blockLength=2 | taskId=cls-3a-sub-3a-simge-tasdemir-english-elective-teach-simge-tasdemir-dist-1
+ [TASK-GEN] GÖRSEL | 3A | blockLength=2 | taskId=cls-3a-sub-3a-ayse-seyda-soydamal-gorsel-teach-ayse-seyda-soydamal-dist-0
+ [TASK-GEN] MÜZİK | 3A | blockLength=2 | taskId=cls-3a-sub-3a-ibrahim-guler-muzik-teach-ibrahim-guler-dist-0
+ [TASK-GEN] BEDEN EĞİTİMİ | 3A | blockLength=2 | taskId=cls-3a-sub-3a-elif-akarsu-beden-egitimi-teach-elif-akarsu-dist-0
+ [TASK-GEN] TÜRKÇE | 2B | blockLength=3 | taskId=cls-2b-sub-2b-sevtap-karadayi-turkce-teach-sevtap-karadayi-dist-0
+ [TASK-GEN] TÜRKÇE | 2B | blockLength=3 | taskId=cls-2b-sub-2b-sevtap-karadayi-turkce-teach-sevtap-karadayi-dist-1
+ [TASK-GEN] TÜRKÇE | 2B | blockLength=2 | taskId=cls-2b-sub-2b-sevtap-karadayi-turkce-teach-sevtap-karadayi-dist-2
+ [TASK-GEN] TÜRKÇE | 2B | blockLength=2 | taskId=cls-2b-sub-2b-sevtap-karadayi-turkce-teach-sevtap-karadayi-dist-3
+ [TASK-GEN] TÜRKÇE | 2B | blockLength=2 | taskId=cls-2b-sub-2b-sevtap-karadayi-turkce-teach-sevtap-karadayi-dist-4
+ [TASK-GEN] MATEMATİK | 2B | blockLength=2 | taskId=cls-2b-sub-2b-sevtap-karadayi-matematik-teach-sevtap-karadayi-dist-0
+ [TASK-GEN] MATEMATİK | 2B | blockLength=2 | taskId=cls-2b-sub-2b-sevtap-karadayi-matematik-teach-sevtap-karadayi-dist-1
+ [TASK-GEN] HAYAT BİLGİSİ | 2B | blockLength=2 | taskId=cls-2b-sub-2b-sevtap-karadayi-hayat-bilgisi-teach-sevtap-karadayi-dist-0
+ [TASK-GEN] HAYAT BİLGİSİ | 2B | blockLength=2 | taskId=cls-2b-sub-2b-sevtap-karadayi-hayat-bilgisi-teach-sevtap-karadayi-dist-1
+ [TASK-GEN] ENGLISH ELECTIVE | 2B | blockLength=2 | taskId=cls-2b-sub-2b-zeyneb-sarac-english-elective-teach-zeyneb-sarac-dist-0
+ [TASK-GEN] ENGLISH ELECTIVE | 2B | blockLength=2 | taskId=cls-2b-sub-2b-zeyneb-sarac-english-elective-teach-zeyneb-sarac-dist-1
+ [TASK-GEN] İNGİLİZCE | 2B | blockLength=2 | taskId=cls-2b-sub-2b-simge-tasdemir-ingilizce-teach-simge-tasdemir-dist-0
+ [TASK-GEN] İNGİLİZCE | 2B | blockLength=2 | taskId=cls-2b-sub-2b-simge-tasdemir-ingilizce-teach-simge-tasdemir-dist-1
+ [TASK-GEN] İNGİLİZCE | 2B | blockLength=2 | taskId=cls-2b-sub-2b-simge-tasdemir-ingilizce-teach-simge-tasdemir-dist-2
+ [TASK-GEN] İNGİLİZCE | 2B | blockLength=2 | taskId=cls-2b-sub-2b-simge-tasdemir-ingilizce-teach-simge-tasdemir-dist-3
+ [TASK-GEN] GÖRSEL | 2B | blockLength=2 | taskId=cls-2b-sub-2b-ayse-seyda-soydamal-gorsel-teach-ayse-seyda-soydamal-dist-0
+ [TASK-GEN] MÜZİK | 2B | blockLength=2 | taskId=cls-2b-sub-2b-ibrahim-guler-muzik-teach-ibrahim-guler-dist-0
+ [TASK-GEN] BEDEN EĞİTİMİ | 2B | blockLength=2 | taskId=cls-2b-sub-2b-elif-akarsu-beden-egitimi-teach-elif-akarsu-dist-0
+ [TASK-GEN] TÜRKÇE | 2A | blockLength=3 | taskId=cls-2a-sub-2a-ozkan-erdem-turkce-teach-ozkan-erdem-dist-0
+ [TASK-GEN] TÜRKÇE | 2A | blockLength=3 | taskId=cls-2a-sub-2a-ozkan-erdem-turkce-teach-ozkan-erdem-dist-1
+ [TASK-GEN] TÜRKÇE | 2A | blockLength=2 | taskId=cls-2a-sub-2a-ozkan-erdem-turkce-teach-ozkan-erdem-dist-2
+ [TASK-GEN] TÜRKÇE | 2A | blockLength=2 | taskId=cls-2a-sub-2a-ozkan-erdem-turkce-teach-ozkan-erdem-dist-3
+ [TASK-GEN] TÜRKÇE | 2A | blockLength=2 | taskId=cls-2a-sub-2a-ozkan-erdem-turkce-teach-ozkan-erdem-dist-4
+ [TASK-GEN] MATEMATİK | 2A | blockLength=2 | taskId=cls-2a-sub-2a-ozkan-erdem-matematik-teach-ozkan-erdem-dist-0
+ [TASK-GEN] MATEMATİK | 2A | blockLength=2 | taskId=cls-2a-sub-2a-ozkan-erdem-matematik-teach-ozkan-erdem-dist-1
+ [TASK-GEN] HAYAT BİLGİSİ | 2A | blockLength=2 | taskId=cls-2a-sub-2a-ozkan-erdem-hayat-bilgisi-teach-ozkan-erdem-dist-0
+ [TASK-GEN] HAYAT BİLGİSİ | 2A | blockLength=2 | taskId=cls-2a-sub-2a-ozkan-erdem-hayat-bilgisi-teach-ozkan-erdem-dist-1
+ [TASK-GEN] ENGLISH ELECTIVE | 2A | blockLength=2 | taskId=cls-2a-sub-2a-zeyneb-sarac-english-elective-teach-zeyneb-sarac-dist-0
+ [TASK-GEN] ENGLISH ELECTIVE | 2A | blockLength=2 | taskId=cls-2a-sub-2a-zeyneb-sarac-english-elective-teach-zeyneb-sarac-dist-1
+ [TASK-GEN] İNGİLİZCE | 2A | blockLength=2 | taskId=cls-2a-sub-2a-simge-tasdemir-ingilizce-teach-simge-tasdemir-dist-0
+ [TASK-GEN] İNGİLİZCE | 2A | blockLength=2 | taskId=cls-2a-sub-2a-simge-tasdemir-ingilizce-teach-simge-tasdemir-dist-1
+ [TASK-GEN] İNGİLİZCE | 2A | blockLength=2 | taskId=cls-2a-sub-2a-simge-tasdemir-ingilizce-teach-simge-tasdemir-dist-2
+ [TASK-GEN] İNGİLİZCE | 2A | blockLength=2 | taskId=cls-2a-sub-2a-simge-tasdemir-ingilizce-teach-simge-tasdemir-dist-3
+ [TASK-GEN] GÖRSEL | 2A | blockLength=2 | taskId=cls-2a-sub-2a-ayse-seyda-soydamal-gorsel-teach-ayse-seyda-soydamal-dist-0
+ [TASK-GEN] MÜZİK | 2A | blockLength=2 | taskId=cls-2a-sub-2a-ibrahim-guler-muzik-teach-ibrahim-guler-dist-0
+ [TASK-GEN] BEDEN EĞİTİMİ | 2A | blockLength=2 | taskId=cls-2a-sub-2a-elif-akarsu-beden-egitimi-teach-elif-akarsu-dist-0
+ [TASK-GEN] TÜRKÇE | 1C | blockLength=3 | taskId=cls-1c-sub-1c-mehmet-ali-turk-turkce-teach-mehmet-ali-turk-dist-0
+ [TASK-GEN] TÜRKÇE | 1C | blockLength=3 | taskId=cls-1c-sub-1c-mehmet-ali-turk-turkce-teach-mehmet-ali-turk-dist-1
+ [TASK-GEN] TÜRKÇE | 1C | blockLength=2 | taskId=cls-1c-sub-1c-mehmet-ali-turk-turkce-teach-mehmet-ali-turk-dist-2
+ [TASK-GEN] TÜRKÇE | 1C | blockLength=2 | taskId=cls-1c-sub-1c-mehmet-ali-turk-turkce-teach-mehmet-ali-turk-dist-3
+ [TASK-GEN] TÜRKÇE | 1C | blockLength=2 | taskId=cls-1c-sub-1c-mehmet-ali-turk-turkce-teach-mehmet-ali-turk-dist-4
+ [TASK-GEN] MATEMATİK | 1C | blockLength=2 | taskId=cls-1c-sub-1c-mehmet-ali-turk-matematik-teach-mehmet-ali-turk-dist-0
+ [TASK-GEN] MATEMATİK | 1C | blockLength=2 | taskId=cls-1c-sub-1c-mehmet-ali-turk-matematik-teach-mehmet-ali-turk-dist-1
+ [TASK-GEN] HAYAT BİLGİSİ | 1C | blockLength=2 | taskId=cls-1c-sub-1c-mehmet-ali-turk-hayat-bilgisi-teach-mehmet-ali-turk-dist-0
+ [TASK-GEN] HAYAT BİLGİSİ | 1C | blockLength=2 | taskId=cls-1c-sub-1c-mehmet-ali-turk-hayat-bilgisi-teach-mehmet-ali-turk-dist-1
+ [TASK-GEN] ENGLISH ELECTIVE | 1C | blockLength=2 | taskId=cls-1c-sub-1c-aphivan-celikbasoglu-english-elective-teach-aphivan-celikbasoglu-dist-0
+ [TASK-GEN] ENGLISH ELECTIVE | 1C | blockLength=2 | taskId=cls-1c-sub-1c-aphivan-celikbasoglu-english-elective-teach-aphivan-celikbasoglu-dist-1
+ [TASK-GEN] İNGİLİZCE | 1C | blockLength=2 | taskId=cls-1c-sub-1c-elif-saracoglu-ingilizce-teach-elif-saracoglu-dist-0
+ [TASK-GEN] İNGİLİZCE | 1C | blockLength=2 | taskId=cls-1c-sub-1c-elif-saracoglu-ingilizce-teach-elif-saracoglu-dist-1
+ [TASK-GEN] İNGİLİZCE | 1C | blockLength=2 | taskId=cls-1c-sub-1c-elif-saracoglu-ingilizce-teach-elif-saracoglu-dist-2
+ [TASK-GEN] İNGİLİZCE | 1C | blockLength=2 | taskId=cls-1c-sub-1c-elif-saracoglu-ingilizce-teach-elif-saracoglu-dist-3
+ [TASK-GEN] GÖRSEL | 1C | blockLength=2 | taskId=cls-1c-sub-1c-ayse-seyda-soydamal-gorsel-teach-ayse-seyda-soydamal-dist-0
+ [TASK-GEN] MÜZİK | 1C | blockLength=2 | taskId=cls-1c-sub-1c-ibrahim-guler-muzik-teach-ibrahim-guler-dist-0
+ [TASK-GEN] BEDEN EĞİTİMİ | 1C | blockLength=2 | taskId=cls-1c-sub-1c-elif-akarsu-beden-egitimi-teach-elif-akarsu-dist-0
+ [TASK-GEN] TÜRKÇE | 1B | blockLength=3 | taskId=cls-1b-sub-1b-damla-selinay-dogan-turkce-teach-damla-selinay-dogan-dist-0
+ [TASK-GEN] TÜRKÇE | 1B | blockLength=3 | taskId=cls-1b-sub-1b-damla-selinay-dogan-turkce-teach-damla-selinay-dogan-dist-1
+ [TASK-GEN] TÜRKÇE | 1B | blockLength=2 | taskId=cls-1b-sub-1b-damla-selinay-dogan-turkce-teach-damla-selinay-dogan-dist-2
+ [TASK-GEN] TÜRKÇE | 1B | blockLength=2 | taskId=cls-1b-sub-1b-damla-selinay-dogan-turkce-teach-damla-selinay-dogan-dist-3
+ [TASK-GEN] TÜRKÇE | 1B | blockLength=2 | taskId=cls-1b-sub-1b-damla-selinay-dogan-turkce-teach-damla-selinay-dogan-dist-4
+ [TASK-GEN] MATEMATİK | 1B | blockLength=2 | taskId=cls-1b-sub-1b-damla-selinay-dogan-matematik-teach-damla-selinay-dogan-dist-0
+ [TASK-GEN] MATEMATİK | 1B | blockLength=2 | taskId=cls-1b-sub-1b-damla-selinay-dogan-matematik-teach-damla-selinay-dogan-dist-1
+ [TASK-GEN] HAYAT BİLGİSİ | 1B | blockLength=2 | taskId=cls-1b-sub-1b-damla-selinay-dogan-hayat-bilgisi-teach-damla-selinay-dogan-dist-0
+ [TASK-GEN] HAYAT BİLGİSİ | 1B | blockLength=2 | taskId=cls-1b-sub-1b-damla-selinay-dogan-hayat-bilgisi-teach-damla-selinay-dogan-dist-1
+ [TASK-GEN] İNGİLİZCE | 1B | blockLength=2 | taskId=cls-1b-sub-1b-zeyneb-sarac-ingilizce-teach-zeyneb-sarac-dist-0
+ [TASK-GEN] İNGİLİZCE | 1B | blockLength=2 | taskId=cls-1b-sub-1b-zeyneb-sarac-ingilizce-teach-zeyneb-sarac-dist-1
+ [TASK-GEN] İNGİLİZCE | 1B | blockLength=2 | taskId=cls-1b-sub-1b-zeyneb-sarac-ingilizce-teach-zeyneb-sarac-dist-2
+ [TASK-GEN] İNGİLİZCE | 1B | blockLength=2 | taskId=cls-1b-sub-1b-zeyneb-sarac-ingilizce-teach-zeyneb-sarac-dist-3
+ [TASK-GEN] ENGLISH ELECTIVE | 1B | blockLength=2 | taskId=cls-1b-sub-1b-aphivan-celikbasoglu-english-elective-teach-aphivan-celikbasoglu-dist-0
+ [TASK-GEN] ENGLISH ELECTIVE | 1B | blockLength=2 | taskId=cls-1b-sub-1b-aphivan-celikbasoglu-english-elective-teach-aphivan-celikbasoglu-dist-1
+ [TASK-GEN] GÖRSEL | 1B | blockLength=2 | taskId=cls-1b-sub-1b-ayse-seyda-soydamal-gorsel-teach-ayse-seyda-soydamal-dist-0
+ [TASK-GEN] MÜZİK | 1B | blockLength=2 | taskId=cls-1b-sub-1b-ibrahim-guler-muzik-teach-ibrahim-guler-dist-0
+ [TASK-GEN] BEDEN EĞİTİMİ | 1B | blockLength=2 | taskId=cls-1b-sub-1b-elif-akarsu-beden-egitimi-teach-elif-akarsu-dist-0
+ [TASK-GEN] TÜRKÇE | 1A | blockLength=3 | taskId=cls-1a-sub-1a-ozge-yalcin-turkce-teach-ozge-yalcin-dist-0
+ [TASK-GEN] TÜRKÇE | 1A | blockLength=3 | taskId=cls-1a-sub-1a-ozge-yalcin-turkce-teach-ozge-yalcin-dist-1
+ [TASK-GEN] TÜRKÇE | 1A | blockLength=2 | taskId=cls-1a-sub-1a-ozge-yalcin-turkce-teach-ozge-yalcin-dist-2
+ [TASK-GEN] TÜRKÇE | 1A | blockLength=2 | taskId=cls-1a-sub-1a-ozge-yalcin-turkce-teach-ozge-yalcin-dist-3
+ [TASK-GEN] TÜRKÇE | 1A | blockLength=2 | taskId=cls-1a-sub-1a-ozge-yalcin-turkce-teach-ozge-yalcin-dist-4
+ [TASK-GEN] MATEMATİK | 1A | blockLength=2 | taskId=cls-1a-sub-1a-ozge-yalcin-matematik-teach-ozge-yalcin-dist-0
+ [TASK-GEN] MATEMATİK | 1A | blockLength=2 | taskId=cls-1a-sub-1a-ozge-yalcin-matematik-teach-ozge-yalcin-dist-1
+ [TASK-GEN] HAYAT BİLGİSİ | 1A | blockLength=2 | taskId=cls-1a-sub-1a-ozge-yalcin-hayat-bilgisi-teach-ozge-yalcin-dist-0
+ [TASK-GEN] HAYAT BİLGİSİ | 1A | blockLength=2 | taskId=cls-1a-sub-1a-ozge-yalcin-hayat-bilgisi-teach-ozge-yalcin-dist-1
+ [TASK-GEN] İNGİLİZCE | 1A | blockLength=2 | taskId=cls-1a-sub-1a-zeyneb-sarac-ingilizce-teach-zeyneb-sarac-dist-0
+ [TASK-GEN] İNGİLİZCE | 1A | blockLength=2 | taskId=cls-1a-sub-1a-zeyneb-sarac-ingilizce-teach-zeyneb-sarac-dist-1
+ [TASK-GEN] İNGİLİZCE | 1A | blockLength=2 | taskId=cls-1a-sub-1a-zeyneb-sarac-ingilizce-teach-zeyneb-sarac-dist-2
+ [TASK-GEN] İNGİLİZCE | 1A | blockLength=2 | taskId=cls-1a-sub-1a-zeyneb-sarac-ingilizce-teach-zeyneb-sarac-dist-3
+ [TASK-GEN] ENGLISH ELECTIVE | 1A | blockLength=2 | taskId=cls-1a-sub-1a-aphivan-celikbasoglu-english-elective-teach-aphivan-celikbasoglu-dist-0
+ [TASK-GEN] ENGLISH ELECTIVE | 1A | blockLength=2 | taskId=cls-1a-sub-1a-aphivan-celikbasoglu-english-elective-teach-aphivan-celikbasoglu-dist-1
+ [TASK-GEN] GÖRSEL | 1A | blockLength=2 | taskId=cls-1a-sub-1a-ayse-seyda-soydamal-gorsel-teach-ayse-seyda-soydamal-dist-0
+ [TASK-GEN] MÜZİK | 1A | blockLength=2 | taskId=cls-1a-sub-1a-ibrahim-guler-muzik-teach-ibrahim-guler-dist-0
+ [TASK-GEN] BEDEN EĞİTİMİ | 1A | blockLength=2 | taskId=cls-1a-sub-1a-elif-akarsu-beden-egitimi-teach-elif-akarsu-dist-0
+ [TASK-GEN] SERBEST OYUN | ZEBRA | blockLength=1 | taskId=cls-zebra-sub-zebra-arzu-sapoglu-serbest-oyun-teach-arzu-sapoglu-dist-2
+ [TASK-GEN] BAHÇE | ZEBRA | blockLength=1 | taskId=cls-zebra-sub-zebra-arzu-sapoglu-bahce-teach-arzu-sapoglu-dist-2
+ [TASK-GEN] DÜŞÜNME BECERİLERİ | ZEBRA | blockLength=1 | taskId=cls-zebra-sub-zebra-zeynep-turkmen-dusunme-becerileri-teach-zeynep-turkmen-dist-0
+ [TASK-GEN] GÖRSEL | ZEBRA | blockLength=1 | taskId=cls-zebra-sub-zebra-ayse-seyda-soydamal-gorsel-teach-ayse-seyda-soydamal-dist-0
+ [TASK-GEN] BEDEN EĞİTİMİ | ZEBRA | blockLength=1 | taskId=cls-zebra-sub-zebra-elif-akarsu-beden-egitimi-teach-elif-akarsu-dist-0
+ [TASK-GEN] BİLİŞİM TEKNOLOJİLERİ | ZEBRA | blockLength=1 | taskId=cls-zebra-sub-zebra-gizem-tuzun-bilisim-teknolojileri-teach-gizem-tuzun-dist-0
+ [TASK-GEN] SATRANÇ | ZEBRA | blockLength=1 | taskId=cls-zebra-sub-zebra-ersin-baysan-satranc-teach-ersin-baysan-dist-0
+ [TASK-GEN] ÇİFT DİLLİ DERSLER | PANDA | blockLength=1 | taskId=cls-panda-sub-panda-nazan-kaya-cift-dilli-dersler-teach-nazan-kaya-dist-2
+ [TASK-GEN] BAHÇE | PANDA | blockLength=1 | taskId=cls-panda-sub-panda-nazan-kaya-bahce-teach-nazan-kaya-dist-2
+ [TASK-GEN] SINIF ÖĞRETMENİ | PANDA | blockLength=1 | taskId=cls-panda-sub-panda-nazan-kaya-sinif-ogretmeni-teach-nazan-kaya-dist-3
+ [TASK-GEN] BEDEN EĞİTİMİ | PANDA | blockLength=1 | taskId=cls-panda-sub-panda-elif-akarsu-beden-egitimi-teach-elif-akarsu-dist-0
+ [TASK-GEN] BİLİŞİM TEKNOLOJİLERİ | PANDA | blockLength=1 | taskId=cls-panda-sub-panda-gizem-tuzun-bilisim-teknolojileri-teach-gizem-tuzun-dist-0
+ [TASK-GEN] SERBEST OYUN | KOALA | blockLength=1 | taskId=cls-koala-sub-koala-elif-akilber-serbest-oyun-teach-elif-akilber-dist-2
+ [TASK-GEN] BAHÇE | KOALA | blockLength=1 | taskId=cls-koala-sub-koala-elif-akilber-bahce-teach-elif-akilber-dist-2
+ [TASK-GEN] DÜŞÜNME BECERİLERİ | KOALA | blockLength=1 | taskId=cls-koala-sub-koala-zeynep-turkmen-dusunme-becerileri-teach-zeynep-turkmen-dist-0
+ [TASK-GEN] GÖRSEL | KOALA | blockLength=1 | taskId=cls-koala-sub-koala-ayse-seyda-soydamal-gorsel-teach-ayse-seyda-soydamal-dist-0
+ [TASK-GEN] BEDEN EĞİTİMİ | KOALA | blockLength=1 | taskId=cls-koala-sub-koala-elif-akarsu-beden-egitimi-teach-elif-akarsu-dist-0
+ [TASK-GEN] BİLİŞİM TEKNOLOJİLERİ | KOALA | blockLength=1 | taskId=cls-koala-sub-koala-gizem-tuzun-bilisim-teknolojileri-teach-gizem-tuzun-dist-0
+ [TASK-GEN] SATRANÇ | KOALA | blockLength=1 | taskId=cls-koala-sub-koala-ersin-baysan-satranc-teach-ersin-baysan-dist-0
+ [TASK-GEN] LANG.SKILLS | 8B | blockLength=1 | taskId=cls-8b-sub-8b-ozlem-bostan-langskills-teach-ozlem-bostan-dist-3
+ [TASK-GEN] FEN BİLİMLERİ | 8B | blockLength=1 | taskId=cls-8b-sub-8b-ayca-ulucan-fen-bilimleri-teach-ayca-ulucan-dist-3
+ [TASK-GEN] SOSYAL BİLGİLER | 8B | blockLength=1 | taskId=cls-8b-sub-8b-sevda-altinok-gul-sosyal-bilgiler-teach-sevda-altinok-gul-dist-2
+ [TASK-GEN] DİN KÜLTÜRÜ | 8B | blockLength=1 | taskId=cls-8b-sub-8b-hasan-avci-din-kulturu-teach-hasan-avci-dist-1
+ [TASK-GEN] REHBERLİK | 8B | blockLength=1 | taskId=cls-8b-sub-8b-dogan-yildirim-rehberlik-teach-dogan-yildirim-dist-0
+ [TASK-GEN] LANG.SKILLS | 8A | blockLength=1 | taskId=cls-8a-sub-8a-ozlem-bostan-langskills-teach-ozlem-bostan-dist-3
+ [TASK-GEN] FEN BİLİMLERİ | 8A | blockLength=1 | taskId=cls-8a-sub-8a-ayca-ulucan-fen-bilimleri-teach-ayca-ulucan-dist-3
+ [TASK-GEN] SOSYAL BİLGİLER | 8A | blockLength=1 | taskId=cls-8a-sub-8a-sevda-altinok-gul-sosyal-bilgiler-teach-sevda-altinok-gul-dist-2
+ [TASK-GEN] DİN KÜLTÜRÜ | 8A | blockLength=1 | taskId=cls-8a-sub-8a-hasan-avci-din-kulturu-teach-hasan-avci-dist-1
+ [TASK-GEN] REHBERLİK | 8A | blockLength=1 | taskId=cls-8a-sub-8a-dogan-yildirim-rehberlik-teach-dogan-yildirim-dist-0
+ [TASK-GEN] LITERATURE | 7C | blockLength=1 | taskId=cls-7c-sub-7c-tulay-tellikursun-literature-teach-tulay-tellikursun-dist-1
+ [TASK-GEN] LANG.SKILLS | 7C | blockLength=1 | taskId=cls-7c-sub-7c-parisa-bahrami-langskills-teach-parisa-bahrami-dist-3
+ [TASK-GEN] TÜRKÇE | 7C | blockLength=1 | taskId=cls-7c-sub-7c-harun-coskun-turkce-teach-harun-coskun-dist-2
+ [TASK-GEN] MATEMATİK | 7C | blockLength=1 | taskId=cls-7c-sub-7c-isilay-alkan-matematik-teach-isilay-alkan-dist-3
+ [TASK-GEN] MÜZİK | 7C | blockLength=1 | taskId=cls-7c-sub-7c-elif-kesgin-muzik-teach-elif-kesgin-dist-0
+ [TASK-GEN] LANG.SKILLS | 7B | blockLength=1 | taskId=cls-7b-sub-7b-eser-kesen-langskills-teach-eser-kesen-dist-3
+ [TASK-GEN] LITERATURE | 7B | blockLength=1 | taskId=cls-7b-sub-7b-gulden-ulhan-literature-teach-gulden-ulhan-dist-1
+ [TASK-GEN] TÜRKÇE | 7B | blockLength=1 | taskId=cls-7b-sub-7b-harun-coskun-turkce-teach-harun-coskun-dist-2
+ [TASK-GEN] MATEMATİK | 7B | blockLength=1 | taskId=cls-7b-sub-7b-isilay-alkan-matematik-teach-isilay-alkan-dist-3
+ [TASK-GEN] MÜZİK | 7B | blockLength=1 | taskId=cls-7b-sub-7b-elif-kesgin-muzik-teach-elif-kesgin-dist-0
+ [TASK-GEN] LANG.SKILLS | 7A | blockLength=1 | taskId=cls-7a-sub-7a-parisa-bahrami-langskills-teach-parisa-bahrami-dist-3
+ [TASK-GEN] LITERATURE | 7A | blockLength=1 | taskId=cls-7a-sub-7a-gulden-ulhan-literature-teach-gulden-ulhan-dist-1
+ [TASK-GEN] TÜRKÇE | 7A | blockLength=1 | taskId=cls-7a-sub-7a-harun-coskun-turkce-teach-harun-coskun-dist-2
+ [TASK-GEN] MATEMATİK | 7A | blockLength=1 | taskId=cls-7a-sub-7a-isilay-alkan-matematik-teach-isilay-alkan-dist-3
+ [TASK-GEN] MÜZİK | 7A | blockLength=1 | taskId=cls-7a-sub-7a-elif-kesgin-muzik-teach-elif-kesgin-dist-0
+ [TASK-GEN] ORACY | 6D | blockLength=1 | taskId=cls-6d-sub-6d-eser-kesen-oracy-teach-eser-kesen-dist-0
+ [TASK-GEN] LANG.SKILLS | 6D | blockLength=1 | taskId=cls-6d-sub-6d-parisa-bahrami-langskills-teach-parisa-bahrami-dist-3
+ [TASK-GEN] FEN BİLİMLERİ | 6D | blockLength=1 | taskId=cls-6d-sub-6d-gulenay-cakiroglu-fen-bilimleri-teach-gulenay-cakiroglu-dist-2
+ [TASK-GEN] SOSYAL BİLGİLER | 6D | blockLength=1 | taskId=cls-6d-sub-6d-sevda-altinok-gul-sosyal-bilgiler-teach-sevda-altinok-gul-dist-1
+ [TASK-GEN] DİN KÜLTÜRÜ | 6D | blockLength=1 | taskId=cls-6d-sub-6d-hasan-avci-din-kulturu-teach-hasan-avci-dist-0
+ [TASK-GEN] ORACY | 6C | blockLength=1 | taskId=cls-6c-sub-6c-tom-how-oracy-teach-tom-how-dist-0
+ [TASK-GEN] LANG.SKILLS | 6C | blockLength=1 | taskId=cls-6c-sub-6c-eser-kesen-langskills-teach-eser-kesen-dist-3
+ [TASK-GEN] FEN BİLİMLERİ | 6C | blockLength=1 | taskId=cls-6c-sub-6c-gulenay-cakiroglu-fen-bilimleri-teach-gulenay-cakiroglu-dist-2
+ [TASK-GEN] SOSYAL BİLGİLER | 6C | blockLength=1 | taskId=cls-6c-sub-6c-sevda-altinok-gul-sosyal-bilgiler-teach-sevda-altinok-gul-dist-1
+ [TASK-GEN] DİN KÜLTÜRÜ | 6C | blockLength=1 | taskId=cls-6c-sub-6c-hasan-avci-din-kulturu-teach-hasan-avci-dist-0
+ [TASK-GEN] ORACY | 6B | blockLength=1 | taskId=cls-6b-sub-6b-tugba-tekeli-oracy-teach-tugba-tekeli-dist-0
+ [TASK-GEN] LANG.SKILLS | 6B | blockLength=1 | taskId=cls-6b-sub-6b-evren-birkan-langskills-teach-evren-birkan-dist-3
+ [TASK-GEN] FEN BİLİMLERİ | 6B | blockLength=1 | taskId=cls-6b-sub-6b-gulenay-cakiroglu-fen-bilimleri-teach-gulenay-cakiroglu-dist-2
+ [TASK-GEN] SOSYAL BİLGİLER | 6B | blockLength=1 | taskId=cls-6b-sub-6b-sevda-altinok-gul-sosyal-bilgiler-teach-sevda-altinok-gul-dist-1
+ [TASK-GEN] DİN KÜLTÜRÜ | 6B | blockLength=1 | taskId=cls-6b-sub-6b-hasan-avci-din-kulturu-teach-hasan-avci-dist-0
+ [TASK-GEN] ORACY | 6A | blockLength=1 | taskId=cls-6a-sub-6a-tugba-tekeli-oracy-teach-tugba-tekeli-dist-0
+ [TASK-GEN] LANG.SKILLS | 6A | blockLength=1 | taskId=cls-6a-sub-6a-ozlem-bostan-langskills-teach-ozlem-bostan-dist-3
+ [TASK-GEN] FEN BİLİMLERİ | 6A | blockLength=1 | taskId=cls-6a-sub-6a-gulenay-cakiroglu-fen-bilimleri-teach-gulenay-cakiroglu-dist-2
+ [TASK-GEN] SOSYAL BİLGİLER | 6A | blockLength=1 | taskId=cls-6a-sub-6a-sevda-altinok-gul-sosyal-bilgiler-teach-sevda-altinok-gul-dist-1
+ [TASK-GEN] DİN KÜLTÜRÜ | 6A | blockLength=1 | taskId=cls-6a-sub-6a-hasan-avci-din-kulturu-teach-hasan-avci-dist-0
+ [TASK-GEN] ENGLISH ELECTIVE | 5D | blockLength=1 | taskId=cls-5d-sub-5d-english-elective-ogrt-english-elective-teach-english-elective-ogrt-dist-1
+ [TASK-GEN] LANG.SKILLS | 5D | blockLength=1 | taskId=cls-5d-sub-5d-evren-birkan-langskills-teach-evren-birkan-dist-3
+ [TASK-GEN] LITERATURE | 5D | blockLength=1 | taskId=cls-5d-sub-5d-tulay-tellikursun-literature-teach-tulay-tellikursun-dist-1
+ [TASK-GEN] MATEMATİK | 5D | blockLength=1 | taskId=cls-5d-sub-5d-isilay-alkan-matematik-teach-isilay-alkan-dist-2
+ [TASK-GEN] SOSYAL BİLGİLER | 5D | blockLength=1 | taskId=cls-5d-sub-5d-candan-teoman-sosyal-bilgiler-teach-candan-teoman-dist-1
+ [TASK-GEN] DİN KÜLTÜRÜ | 5D | blockLength=1 | taskId=cls-5d-sub-5d-hasan-avci-din-kulturu-teach-hasan-avci-dist-0
+ [TASK-GEN] MÜZİK | 5D | blockLength=1 | taskId=cls-5d-sub-5d-elif-kesgin-muzik-teach-elif-kesgin-dist-0
+ [TASK-GEN] ENGLISH ELECTIVE | 5C | blockLength=1 | taskId=cls-5c-sub-5c-english-elective-ogrt-english-elective-teach-english-elective-ogrt-dist-1
+ [TASK-GEN] LANG.SKILLS | 5C | blockLength=1 | taskId=cls-5c-sub-5c-evren-birkan-langskills-teach-evren-birkan-dist-3
+ [TASK-GEN] LITERATURE | 5C | blockLength=1 | taskId=cls-5c-sub-5c-tulay-tellikursun-literature-teach-tulay-tellikursun-dist-1
+ [TASK-GEN] MATEMATİK | 5C | blockLength=1 | taskId=cls-5c-sub-5c-sevcan-sahin-matematik-teach-sevcan-sahin-dist-2
+ [TASK-GEN] SOSYAL BİLGİLER | 5C | blockLength=1 | taskId=cls-5c-sub-5c-candan-teoman-sosyal-bilgiler-teach-candan-teoman-dist-1
+ [TASK-GEN] DİN KÜLTÜRÜ | 5C | blockLength=1 | taskId=cls-5c-sub-5c-hasan-avci-din-kulturu-teach-hasan-avci-dist-0
+ [TASK-GEN] MÜZİK | 5C | blockLength=1 | taskId=cls-5c-sub-5c-elif-kesgin-muzik-teach-elif-kesgin-dist-0
+ [TASK-GEN] LANG.SKILLS | 5B | blockLength=1 | taskId=cls-5b-sub-5b-tugba-tekeli-langskills-teach-tugba-tekeli-dist-3
+ [TASK-GEN] LITERATURE | 5B | blockLength=1 | taskId=cls-5b-sub-5b-tom-how-literature-teach-tom-how-dist-1
+ [TASK-GEN] ENGLISH ELECTIVE | 5B | blockLength=1 | taskId=cls-5b-sub-5b-english-elective-ogrt-english-elective-teach-english-elective-ogrt-dist-1
+ [TASK-GEN] MATEMATİK | 5B | blockLength=1 | taskId=cls-5b-sub-5b-sevcan-sahin-matematik-teach-sevcan-sahin-dist-2
+ [TASK-GEN] SOSYAL BİLGİLER | 5B | blockLength=1 | taskId=cls-5b-sub-5b-candan-teoman-sosyal-bilgiler-teach-candan-teoman-dist-1
+ [TASK-GEN] DİN KÜLTÜRÜ | 5B | blockLength=1 | taskId=cls-5b-sub-5b-hasan-avci-din-kulturu-teach-hasan-avci-dist-0
+ [TASK-GEN] MÜZİK | 5B | blockLength=1 | taskId=cls-5b-sub-5b-elif-kesgin-muzik-teach-elif-kesgin-dist-0
+ [TASK-GEN] LANG.SKILLS | 5A | blockLength=1 | taskId=cls-5a-sub-5a-tugba-tekeli-langskills-teach-tugba-tekeli-dist-3
+ [TASK-GEN] LITERATURE | 5A | blockLength=1 | taskId=cls-5a-sub-5a-tom-how-literature-teach-tom-how-dist-1
+ [TASK-GEN] ENGLISH ELECTIVE | 5A | blockLength=1 | taskId=cls-5a-sub-5a-english-elective-ogrt-english-elective-teach-english-elective-ogrt-dist-1
+ [TASK-GEN] MATEMATİK | 5A | blockLength=1 | taskId=cls-5a-sub-5a-sevcan-sahin-matematik-teach-sevcan-sahin-dist-2
+ [TASK-GEN] SOSYAL BİLGİLER | 5A | blockLength=1 | taskId=cls-5a-sub-5a-candan-teoman-sosyal-bilgiler-teach-candan-teoman-dist-1
+ [TASK-GEN] DİN KÜLTÜRÜ | 5A | blockLength=1 | taskId=cls-5a-sub-5a-hasan-avci-din-kulturu-teach-hasan-avci-dist-0
+ [TASK-GEN] MÜZİK | 5A | blockLength=1 | taskId=cls-5a-sub-5a-elif-kesgin-muzik-teach-elif-kesgin-dist-0
+ [TASK-GEN] MATEMATİK | 4C | blockLength=1 | taskId=cls-4c-sub-4c-oyku-benli-matematik-teach-oyku-benli-dist-2
+ [TASK-GEN] FEN BİLİMLERİ | 4C | blockLength=1 | taskId=cls-4c-sub-4c-oyku-benli-fen-bilimleri-teach-oyku-benli-dist-1
+ [TASK-GEN] SOSYAL BİLGİLER | 4C | blockLength=1 | taskId=cls-4c-sub-4c-oyku-benli-sosyal-bilgiler-teach-oyku-benli-dist-1
+ [TASK-GEN] DÜŞÜNME BECERİLERİ | 4C | blockLength=1 | taskId=cls-4c-sub-4c-zeynep-turkmen-dusunme-becerileri-teach-zeynep-turkmen-dist-0
+ [TASK-GEN] MÜZİK | 4C | blockLength=1 | taskId=cls-4c-sub-4c-ibrahim-guler-muzik-teach-ibrahim-guler-dist-0
+ [TASK-GEN] BİLİŞİM TEKNOLOJİLERİ | 4C | blockLength=1 | taskId=cls-4c-sub-4c-gizem-tuzun-bilisim-teknolojileri-teach-gizem-tuzun-dist-0
+ [TASK-GEN] DANS | 4C | blockLength=1 | taskId=cls-4c-sub-4c-nurcan-kinik-dans-teach-nurcan-kinik-dist-0
+ [TASK-GEN] MATEMATİK | 4B | blockLength=1 | taskId=cls-4b-sub-4b-serkan-sahin-matematik-teach-serkan-sahin-dist-2
+ [TASK-GEN] FEN BİLİMLERİ | 4B | blockLength=1 | taskId=cls-4b-sub-4b-serkan-sahin-fen-bilimleri-teach-serkan-sahin-dist-1
+ [TASK-GEN] SOSYAL BİLGİLER | 4B | blockLength=1 | taskId=cls-4b-sub-4b-serkan-sahin-sosyal-bilgiler-teach-serkan-sahin-dist-1
+ [TASK-GEN] DÜŞÜNME BECERİLERİ | 4B | blockLength=1 | taskId=cls-4b-sub-4b-zeynep-turkmen-dusunme-becerileri-teach-zeynep-turkmen-dist-0
+ [TASK-GEN] MÜZİK | 4B | blockLength=1 | taskId=cls-4b-sub-4b-ibrahim-guler-muzik-teach-ibrahim-guler-dist-0
+ [TASK-GEN] BİLİŞİM TEKNOLOJİLERİ | 4B | blockLength=1 | taskId=cls-4b-sub-4b-gizem-tuzun-bilisim-teknolojileri-teach-gizem-tuzun-dist-0
+ [TASK-GEN] DANS | 4B | blockLength=1 | taskId=cls-4b-sub-4b-nurcan-kinik-dans-teach-nurcan-kinik-dist-0
+ [TASK-GEN] MATEMATİK | 4A | blockLength=1 | taskId=cls-4a-sub-4a-ayse-senol-matematik-teach-ayse-senol-dist-2
+ [TASK-GEN] FEN BİLİMLERİ | 4A | blockLength=1 | taskId=cls-4a-sub-4a-ayse-senol-fen-bilimleri-teach-ayse-senol-dist-1
+ [TASK-GEN] SOSYAL BİLGİLER | 4A | blockLength=1 | taskId=cls-4a-sub-4a-ayse-senol-sosyal-bilgiler-teach-ayse-senol-dist-1
+ [TASK-GEN] DÜŞÜNME BECERİLERİ | 4A | blockLength=1 | taskId=cls-4a-sub-4a-zeynep-turkmen-dusunme-becerileri-teach-zeynep-turkmen-dist-0
+ [TASK-GEN] MÜZİK | 4A | blockLength=1 | taskId=cls-4a-sub-4a-ibrahim-guler-muzik-teach-ibrahim-guler-dist-0
+ [TASK-GEN] BİLİŞİM TEKNOLOJİLERİ | 4A | blockLength=1 | taskId=cls-4a-sub-4a-gizem-tuzun-bilisim-teknolojileri-teach-gizem-tuzun-dist-0
+ [TASK-GEN] DANS | 4A | blockLength=1 | taskId=cls-4a-sub-4a-nurcan-kinik-dans-teach-nurcan-kinik-dist-0
+ [TASK-GEN] DÜŞÜNME BECERİLERİ | 3B | blockLength=1 | taskId=cls-3b-sub-3b-zeynep-turkmen-dusunme-becerileri-teach-zeynep-turkmen-dist-0
+ [TASK-GEN] BİLİŞİM TEKNOLOJİLERİ | 3B | blockLength=1 | taskId=cls-3b-sub-3b-gizem-tuzun-bilisim-teknolojileri-teach-gizem-tuzun-dist-0
+ [TASK-GEN] DANS | 3B | blockLength=1 | taskId=cls-3b-sub-3b-nurcan-kinik-dans-teach-nurcan-kinik-dist-0
+ [TASK-GEN] SATRANÇ | 3B | blockLength=1 | taskId=cls-3b-sub-3b-ersin-baysan-satranc-teach-ersin-baysan-dist-0
+ [TASK-GEN] MATEMATİK | 3B | blockLength=1 | taskId=cls-3b-sub-3b-berna-kafali-matematik-teach-berna-kafali-dist-2
+ [TASK-GEN] HAYAT BİLGİSİ | 3B | blockLength=1 | taskId=cls-3b-sub-3b-berna-kafali-hayat-bilgisi-teach-berna-kafali-dist-1
+ [TASK-GEN] FEN BİLİMLERİ | 3B | blockLength=1 | taskId=cls-3b-sub-3b-berna-kafali-fen-bilimleri-teach-berna-kafali-dist-1
+ [TASK-GEN] MATEMATİK | 3A | blockLength=1 | taskId=cls-3a-sub-3a-gamze-kalipci-yilmaz-matematik-teach-gamze-kalipci-yilmaz-dist-2
+ [TASK-GEN] HAYAT BİLGİSİ | 3A | blockLength=1 | taskId=cls-3a-sub-3a-gamze-kalipci-yilmaz-hayat-bilgisi-teach-gamze-kalipci-yilmaz-dist-1
+ [TASK-GEN] FEN BİLİMLERİ | 3A | blockLength=1 | taskId=cls-3a-sub-3a-gamze-kalipci-yilmaz-fen-bilimleri-teach-gamze-kalipci-yilmaz-dist-1
+ [TASK-GEN] DÜŞÜNME BECERİLERİ | 3A | blockLength=1 | taskId=cls-3a-sub-3a-zeynep-turkmen-dusunme-becerileri-teach-zeynep-turkmen-dist-0
+ [TASK-GEN] BİLİŞİM TEKNOLOJİLERİ | 3A | blockLength=1 | taskId=cls-3a-sub-3a-gizem-tuzun-bilisim-teknolojileri-teach-gizem-tuzun-dist-0
+ [TASK-GEN] DANS | 3A | blockLength=1 | taskId=cls-3a-sub-3a-nurcan-kinik-dans-teach-nurcan-kinik-dist-0
+ [TASK-GEN] SATRANÇ | 3A | blockLength=1 | taskId=cls-3a-sub-3a-ersin-baysan-satranc-teach-ersin-baysan-dist-0
+ [TASK-GEN] MATEMATİK | 2B | blockLength=1 | taskId=cls-2b-sub-2b-sevtap-karadayi-matematik-teach-sevtap-karadayi-dist-2
+ [TASK-GEN] DÜŞÜNME BECERİLERİ | 2B | blockLength=1 | taskId=cls-2b-sub-2b-zeynep-turkmen-dusunme-becerileri-teach-zeynep-turkmen-dist-0
+ [TASK-GEN] BİLİŞİM TEKNOLOJİLERİ | 2B | blockLength=1 | taskId=cls-2b-sub-2b-gizem-tuzun-bilisim-teknolojileri-teach-gizem-tuzun-dist-0
+ [TASK-GEN] DANS | 2B | blockLength=1 | taskId=cls-2b-sub-2b-nurcan-kinik-dans-teach-nurcan-kinik-dist-0
+ [TASK-GEN] SATRANÇ | 2B | blockLength=1 | taskId=cls-2b-sub-2b-ersin-baysan-satranc-teach-ersin-baysan-dist-0
+ [TASK-GEN] MATEMATİK | 2A | blockLength=1 | taskId=cls-2a-sub-2a-ozkan-erdem-matematik-teach-ozkan-erdem-dist-2
+ [TASK-GEN] DÜŞÜNME BECERİLERİ | 2A | blockLength=1 | taskId=cls-2a-sub-2a-zeynep-turkmen-dusunme-becerileri-teach-zeynep-turkmen-dist-0
+ [TASK-GEN] BİLİŞİM TEKNOLOJİLERİ | 2A | blockLength=1 | taskId=cls-2a-sub-2a-gizem-tuzun-bilisim-teknolojileri-teach-gizem-tuzun-dist-0
+ [TASK-GEN] DANS | 2A | blockLength=1 | taskId=cls-2a-sub-2a-nurcan-kinik-dans-teach-nurcan-kinik-dist-0
+ [TASK-GEN] SATRANÇ | 2A | blockLength=1 | taskId=cls-2a-sub-2a-ersin-baysan-satranc-teach-ersin-baysan-dist-0
+ [TASK-GEN] MATEMATİK | 1C | blockLength=1 | taskId=cls-1c-sub-1c-mehmet-ali-turk-matematik-teach-mehmet-ali-turk-dist-2
+ [TASK-GEN] DÜŞÜNME BECERİLERİ | 1C | blockLength=1 | taskId=cls-1c-sub-1c-zeynep-turkmen-dusunme-becerileri-teach-zeynep-turkmen-dist-0
+ [TASK-GEN] BİLİŞİM TEKNOLOJİLERİ | 1C | blockLength=1 | taskId=cls-1c-sub-1c-gizem-tuzun-bilisim-teknolojileri-teach-gizem-tuzun-dist-0
+ [TASK-GEN] DANS | 1C | blockLength=1 | taskId=cls-1c-sub-1c-nurcan-kinik-dans-teach-nurcan-kinik-dist-0
+ [TASK-GEN] SATRANÇ | 1C | blockLength=1 | taskId=cls-1c-sub-1c-ersin-baysan-satranc-teach-ersin-baysan-dist-0
+ [TASK-GEN] MATEMATİK | 1B | blockLength=1 | taskId=cls-1b-sub-1b-damla-selinay-dogan-matematik-teach-damla-selinay-dogan-dist-2
+ [TASK-GEN] DÜŞÜNME BECERİLERİ | 1B | blockLength=1 | taskId=cls-1b-sub-1b-zeynep-turkmen-dusunme-becerileri-teach-zeynep-turkmen-dist-0
+ [TASK-GEN] BİLİŞİM TEKNOLOJİLERİ | 1B | blockLength=1 | taskId=cls-1b-sub-1b-gizem-tuzun-bilisim-teknolojileri-teach-gizem-tuzun-dist-0
+ [TASK-GEN] DANS | 1B | blockLength=1 | taskId=cls-1b-sub-1b-nurcan-kinik-dans-teach-nurcan-kinik-dist-0
+ [TASK-GEN] SATRANÇ | 1B | blockLength=1 | taskId=cls-1b-sub-1b-ersin-baysan-satranc-teach-ersin-baysan-dist-0
+ [TASK-GEN] MATEMATİK | 1A | blockLength=1 | taskId=cls-1a-sub-1a-ozge-yalcin-matematik-teach-ozge-yalcin-dist-2
+ [TASK-GEN] DÜŞÜNME BECERİLERİ | 1A | blockLength=1 | taskId=cls-1a-sub-1a-zeynep-turkmen-dusunme-becerileri-teach-zeynep-turkmen-dist-0
+ [TASK-GEN] BİLİŞİM TEKNOLOJİLERİ | 1A | blockLength=1 | taskId=cls-1a-sub-1a-gizem-tuzun-bilisim-teknolojileri-teach-gizem-tuzun-dist-0
+ [TASK-GEN] DANS | 1A | blockLength=1 | taskId=cls-1a-sub-1a-nurcan-kinik-dans-teach-nurcan-kinik-dist-0
+ [TASK-GEN] SATRANÇ | 1A | blockLength=1 | taskId=cls-1a-sub-1a-ersin-baysan-satranc-teach-ersin-baysan-dist-0
+ === DISTRIBUTION DEBUG END ===
+ [MAIN-PLACE] MÜZİK | ZEBRA | Salı | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] DANS | ZEBRA | Cuma | P2,3 | 2h | 0→2/2
+ [MAIN-PLACE] GÖRSEL | PANDA | Pazartesi | P2,3 | 2h | 0→2/2
+ [MAIN-PLACE] MÜZİK | PANDA | Çarşamba | P2,3 | 2h | 0→2/2
+ [MAIN-PLACE] DANS | PANDA | Çarşamba | P6,7 | 2h | 0→2/2
+ [MAIN-PLACE] MÜZİK | KOALA | Pazartesi | P3,4 | 2h | 0→2/2
+ [MAIN-PLACE] DANS | KOALA | Pazartesi | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] BEDEN EĞİTİMİ | 8B | Pazartesi | P3,4 | 2h | 0→2/2
+ [MAIN-PLACE] BEDEN EĞİTİMİ | 8A | Salı | P2,3 | 2h | 0→2/2
+ [MAIN-PLACE] BEDEN EĞİTİMİ | 7C | Çarşamba | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] GÖRSEL | 7C | Cuma | P3,4 | 2h | 0→2/2
+ [MAIN-PLACE] İSPANYOLCA / ALMANCA | 7C | Pazartesi | P2,3 | 2h | 0→2/2
+ [MAIN-PLACE] BİLİŞİM TEKNOLOJİLERİ | 7C | Çarşamba | P4,5 | 2h | 0→2/2
+ [MAIN-PLACE] GÖRSEL | 7B | Pazartesi | P3,4 | 2h | 0→2/2
+ [MAIN-PLACE] BEDEN EĞİTİMİ | 7B | Cuma | P2,3 | 2h | 0→2/2
+ [MAIN-PLACE] BİLİŞİM TEKNOLOJİLERİ | 7B | Pazartesi | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] İSPANYOLCA / ALMANCA | 7B | Cuma | P4,5 | 2h | 0→2/2
+ [MAIN-PLACE] GÖRSEL | 7A | Salı | P4,5 | 2h | 0→2/2
+ [MAIN-PLACE] BEDEN EĞİTİMİ | 7A | Çarşamba | P3,4 | 2h | 0→2/2
+ [MAIN-PLACE] BİLİŞİM TEKNOLOJİLERİ | 7A | Cuma | P2,3 | 2h | 0→2/2
+ [MAIN-PLACE] İSPANYOLCA / ALMANCA | 7A | Salı | P2,3 | 2h | 0→2/2
+ [MAIN-PLACE] GÖRSEL | 6D | Perşembe | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] MÜZİK | 6D | Cuma | P4,5 | 2h | 0→2/2
+ [MAIN-PLACE] BEDEN EĞİTİMİ | 6D | Çarşamba | P2,3 | 2h | 0→2/2
+ [MAIN-PLACE] BİLİŞİM TEKNOLOJİLERİ | 6D | Salı | P4,5 | 2h | 0→2/2
+ [MAIN-PLACE] İSPANYOLCA / ALMANCA | 6D | Perşembe | P3,4 | 2h | 0→2/2
+ [MAIN-PLACE] GÖRSEL | 6C | Salı | P2,3 | 2h | 0→2/2
+ [MAIN-PLACE] MÜZİK | 6C | Pazartesi | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] BEDEN EĞİTİMİ | 6C | Pazartesi | P4,5 | 2h | 0→2/2
+ [MAIN-PLACE] BİLİŞİM TEKNOLOJİLERİ | 6C | Perşembe | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] İSPANYOLCA / ALMANCA | 6C | Cuma | P2,3 | 2h | 0→2/2
+ [MAIN-PLACE] GÖRSEL | 6B | Cuma | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] MÜZİK | 6B | Salı | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] BEDEN EĞİTİMİ | 6B | Cuma | P4,5 | 2h | 0→2/2
+ [MAIN-PLACE] BİLİŞİM TEKNOLOJİLERİ | 6B | Çarşamba | P2,3 | 2h | 0→2/2
+ [MAIN-PLACE] İSPANYOLCA / ALMANCA | 6B | Perşembe | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] GÖRSEL | 6A | Pazartesi | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] MÜZİK | 6A | Salı | P3,4 | 2h | 0→2/2
+ [MAIN-PLACE] BEDEN EĞİTİMİ | 6A | Perşembe | P2,3 | 2h | 0→2/2
+ [MAIN-PLACE] BİLİŞİM TEKNOLOJİLERİ | 6A | Salı | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] İSPANYOLCA / ALMANCA | 6A | Salı | P8,9 | 2h | 0→2/2
+ [MAIN-PLACE] GÖRSEL | 5D | Çarşamba | P4,5 | 2h | 0→2/2
+ [MAIN-PLACE] BEDEN EĞİTİMİ | 5D | Cuma | P4,5 | 2h | 0→2/2
+ [MAIN-PLACE] BİLİŞİM TEKNOLOJİLERİ | 5D | Pazartesi | P3,4 | 2h | 0→2/2
+ [MAIN-PLACE] İSPANYOLCA / ALMANCA | 5D | Pazartesi | P8,9 | 2h | 0→2/2
+ [MAIN-PLACE] GÖRSEL | 5C | Salı | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] BEDEN EĞİTİMİ | 5C | Salı | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] BİLİŞİM TEKNOLOJİLERİ | 5C | Cuma | P4,5 | 2h | 0→2/2
+ [MAIN-PLACE] İSPANYOLCA / ALMANCA | 5C | Salı | P4,5 | 2h | 0→2/2
+ [MAIN-PLACE] GÖRSEL | 5B | Perşembe | P3,4 | 2h | 0→2/2
+ [MAIN-PLACE] BEDEN EĞİTİMİ | 5B | Pazartesi | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] BİLİŞİM TEKNOLOJİLERİ | 5B | Salı | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] İSPANYOLCA / ALMANCA | 5B | Çarşamba | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] GÖRSEL | 5A | Pazartesi | P8,9 | 2h | 0→2/2
+ [MAIN-PLACE] BEDEN EĞİTİMİ | 5A | Salı | P4,5 | 2h | 0→2/2
+ [MAIN-PLACE] BİLİŞİM TEKNOLOJİLERİ | 5A | Perşembe | P3,4 | 2h | 0→2/2
+ [MAIN-PLACE] İSPANYOLCA / ALMANCA | 5A | Perşembe | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] GÖRSEL | 4C | Salı | P2,3 | 2h | 0→2/2
+ [MAIN-PLACE] BEDEN EĞİTİMİ | 4C | Pazartesi | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] İSPANYOLCA / ALMANCA | 4C | Cuma | P6,7 | 2h | 0→2/2
+ [MAIN-PLACE] GÖRSEL | 4B | Çarşamba | P2,3 | 2h | 0→2/2
+ [MAIN-PLACE] BEDEN EĞİTİMİ | 4B | Salı | P6,7 | 2h | 0→2/2
+ [MAIN-PLACE] İSPANYOLCA / ALMANCA | 4B | Pazartesi | P6,7 | 2h | 0→2/2
+ [MAIN-PLACE] GÖRSEL | 4A | Cuma | P3,4 | 2h | 0→2/2
+ [MAIN-PLACE] BEDEN EĞİTİMİ | 4A | Perşembe | P6,7 | 2h | 0→2/2
+ [MAIN-PLACE] İSPANYOLCA / ALMANCA | 4A | Salı | P6,7 | 2h | 0→2/2
+ [MAIN-PLACE] GÖRSEL | 3B | Perşembe | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] MÜZİK | 3B | Cuma | P2,3 | 2h | 0→2/2
+ [MAIN-PLACE] BEDEN EĞİTİMİ | 3B | Pazartesi | P2,3 | 2h | 0→2/2
+ [MAIN-PLACE] GÖRSEL | 3A | Salı | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] MÜZİK | 3A | Salı | P3,4 | 2h | 0→2/2
+ [MAIN-PLACE] BEDEN EĞİTİMİ | 3A | Salı | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] GÖRSEL | 2B | Pazartesi | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] MÜZİK | 2B | Çarşamba | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] BEDEN EĞİTİMİ | 2B | Perşembe | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] GÖRSEL | 2A | Çarşamba | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] MÜZİK | 2A | Perşembe | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] BEDEN EĞİTİMİ | 2A | Çarşamba | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] GÖRSEL | 1C | Cuma | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] MÜZİK | 1C | Cuma | P6,7 | 2h | 0→2/2
+ [MAIN-PLACE] BEDEN EĞİTİMİ | 1C | Cuma | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] GÖRSEL | 1B | Pazartesi | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] MÜZİK | 1B | Pazartesi | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] BEDEN EĞİTİMİ | 1B | Pazartesi | P6,7 | 2h | 0→2/2
+ [MAIN-PLACE] GÖRSEL | 1A | Salı | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] MÜZİK | 1A | Perşembe | P3,4 | 2h | 0→2/2
+ [MAIN-PLACE] BEDEN EĞİTİMİ | 1A | Salı | P3,4 | 2h | 0→2/2
+ [MAIN-PLACE] DÜŞÜNME BECERİLERİ | ZEBRA | Salı | P4 | 1h | 0→1/1
+ [MAIN-PLACE] GÖRSEL | ZEBRA | Cuma | P6 | 1h | 0→1/1
+ [MAIN-PLACE] BEDEN EĞİTİMİ | ZEBRA | Cuma | P1 | 1h | 0→1/1
+ [MAIN-PLACE] BİLİŞİM TEKNOLOJİLERİ | ZEBRA | Çarşamba | P1 | 1h | 0→1/1
+ [MAIN-PLACE] SATRANÇ | ZEBRA | Salı | P6 | 1h | 0→1/1
+ [MAIN-PLACE] BEDEN EĞİTİMİ | PANDA | Çarşamba | P1 | 1h | 0→1/1
+ [MAIN-PLACE] BİLİŞİM TEKNOLOJİLERİ | PANDA | Salı | P3 | 1h | 0→1/1
+ [MAIN-PLACE] DÜŞÜNME BECERİLERİ | KOALA | Çarşamba | P3 | 1h | 0→1/1
+ [MAIN-PLACE] GÖRSEL | KOALA | Çarşamba | P1 | 1h | 0→1/1
+ [MAIN-PLACE] BEDEN EĞİTİMİ | KOALA | Perşembe | P3 | 1h | 0→1/1
+ [MAIN-PLACE] BİLİŞİM TEKNOLOJİLERİ | KOALA | Cuma | P6 | 1h | 0→1/1
+ [MAIN-PLACE] SATRANÇ | KOALA | Pazartesi | P6 | 1h | 0→1/1
+ [MAIN-PLACE] MÜZİK | 7C | Perşembe | P1 | 1h | 0→1/1
+ [MAIN-PLACE] MÜZİK | 7B | Pazartesi | P5 | 1h | 0→1/1
+ [MAIN-PLACE] MÜZİK | 7A | Cuma | P1 | 1h | 0→1/1
+ [MAIN-PLACE] MÜZİK | 5D | Perşembe | P2 | 1h | 0→1/1
+ [MAIN-PLACE] MÜZİK | 5C | Cuma | P3 | 1h | 0→1/1
+ [MAIN-PLACE] MÜZİK | 5B | Pazartesi | P3 | 1h | 0→1/1
+ [MAIN-PLACE] MÜZİK | 5A | Çarşamba | P3 | 1h | 0→1/1
+ [MAIN-PLACE] DÜŞÜNME BECERİLERİ | 4C | Pazartesi | P1 | 1h | 0→1/1
+ [MAIN-PLACE] MÜZİK | 4C | Çarşamba | P6 | 1h | 0→1/1
+ [MAIN-PLACE] BİLİŞİM TEKNOLOJİLERİ | 4C | Pazartesi | P6 | 1h | 0→1/1
+ [MAIN-PLACE] DANS | 4C | Salı | P6 | 1h | 0→1/1
+ [MAIN-PLACE] DÜŞÜNME BECERİLERİ | 4B | Cuma | P1 | 1h | 0→1/1
+ [MAIN-PLACE] MÜZİK | 4B | Cuma | P4 | 1h | 0→1/1
+ [MAIN-PLACE] BİLİŞİM TEKNOLOJİLERİ | 4B | Pazartesi | P10 | 1h | 0→1/1
+ [MAIN-PLACE] DANS | 4B | Salı | P1 | 1h | 0→1/1
+ [MAIN-PLACE] DÜŞÜNME BECERİLERİ | 4A | Salı | P3 | 1h | 0→1/1
+ [MAIN-PLACE] MÜZİK | 4A | Salı | P10 | 1h | 0→1/1
+ [MAIN-PLACE] BİLİŞİM TEKNOLOJİLERİ | 4A | Salı | P9 | 1h | 0→1/1
+ [MAIN-PLACE] DANS | 4A | Çarşamba | P2 | 1h | 0→1/1
+ [MAIN-PLACE] DÜŞÜNME BECERİLERİ | 3B | Çarşamba | P4 | 1h | 0→1/1
+ [MAIN-PLACE] BİLİŞİM TEKNOLOJİLERİ | 3B | Cuma | P1 | 1h | 0→1/1
+ [MAIN-PLACE] DANS | 3B | Pazartesi | P6 | 1h | 0→1/1
+ [MAIN-PLACE] SATRANÇ | 3B | Cuma | P6 | 1h | 0→1/1
+ [MAIN-PLACE] DÜŞÜNME BECERİLERİ | 3A | Cuma | P2 | 1h | 0→1/1
+ [MAIN-PLACE] BİLİŞİM TEKNOLOJİLERİ | 3A | Çarşamba | P6 | 1h | 0→1/1
+ [MAIN-PLACE] DANS | 3A | Cuma | P1 | 1h | 0→1/1
+ [MAIN-PLACE] SATRANÇ | 3A | Çarşamba | P4 | 1h | 0→1/1
+ [MAIN-PLACE] DÜŞÜNME BECERİLERİ | 2B | Pazartesi | P2 | 1h | 0→1/1
+ [MAIN-PLACE] BİLİŞİM TEKNOLOJİLERİ | 2B | Pazartesi | P9 | 1h | 0→1/1
+ [MAIN-PLACE] DANS | 2B | Salı | P2 | 1h | 0→1/1
+ [MAIN-PLACE] SATRANÇ | 2B | Salı | P1 | 1h | 0→1/1
+ [MAIN-PLACE] DÜŞÜNME BECERİLERİ | 2A | Perşembe | P6 | 1h | 0→1/1
+ [MAIN-PLACE] BİLİŞİM TEKNOLOJİLERİ | 2A | Salı | P6 | 1h | 0→1/1
+ [MAIN-PLACE] DANS | 2A | Perşembe | P4 | 1h | 0→1/1
+ [MAIN-PLACE] SATRANÇ | 2A | Pazartesi | P1 | 1h | 0→1/1
+ [MAIN-PLACE] DÜŞÜNME BECERİLERİ | 1C | Salı | P2 | 1h | 0→1/1
+ [MAIN-PLACE] BİLİŞİM TEKNOLOJİLERİ | 1C | Çarşamba | P7 | 1h | 0→1/1
+ [MAIN-PLACE] DANS | 1C | Cuma | P4 | 1h | 0→1/1
+ [MAIN-PLACE] SATRANÇ | 1C | Çarşamba | P3 | 1h | 0→1/1
+ [MAIN-PLACE] DÜŞÜNME BECERİLERİ | 1B | Pazartesi | P3 | 1h | 0→1/1
+ [MAIN-PLACE] BİLİŞİM TEKNOLOJİLERİ | 1B | Cuma | P7 | 1h | 0→1/1
+ [MAIN-PLACE] DANS | 1B | Perşembe | P3 | 1h | 0→1/1
+ [MAIN-PLACE] SATRANÇ | 1B | Cuma | P1 | 1h | 0→1/1
+ [MAIN-PLACE] DÜŞÜNME BECERİLERİ | 1A | Cuma | P3 | 1h | 0→1/1
+ [MAIN-PLACE] BİLİŞİM TEKNOLOJİLERİ | 1A | Perşembe | P6 | 1h | 0→1/1
+ [MAIN-PLACE] DANS | 1A | Çarşamba | P3 | 1h | 0→1/1
+ [MAIN-PLACE] SATRANÇ | 1A | Salı | P2 | 1h | 0→1/1
+ [MAIN-PLACE] ÇİFT DİLLİ DERS | ZEBRA | Çarşamba | P8,9 | 2h | 0→2/2
+ [MAIN-PLACE] SERBEST OYUN | ZEBRA | Salı | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] SERBEST OYUN | ZEBRA | Pazartesi | P6,7 | 2h | 0→2/2
+ [MAIN-PLACE] BAHÇE | ZEBRA | Perşembe | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] BAHÇE | ZEBRA | Cuma | P8,9 | 2h | 0→2/2
+ [MAIN-3H-FB] SINIF ÖĞRETMENİ | ZEBRA | Pazartesi | P1,2,3 | 0→3/3
+ [MAIN-3H-FB] SINIF ÖĞRETMENİ | ZEBRA | Salı | P9,10,3 | 0→3/3
+ [MAIN-2H-FB] SINIF ÖĞRETMENİ | ZEBRA | Çarşamba | P2,3 | 0→2/3
+ [MAIN-2H-FB] SINIF ÖĞRETMENİ | ZEBRA | Perşembe | P1,2 | 0→2/3
+ [MAIN-2H-FB] SINIF ÖĞRETMENİ | ZEBRA | Cuma | P4,7 | 0→2/3
+ [MAIN-PLACE] ÇİFT DİLLİ DERS | ZEBRA | Pazartesi | P8,9 | 2h | 0→2/2
+ [MAIN-PLACE] İNGİLİZCE | ZEBRA | Çarşamba | P6,7 | 2h | 0→2/2
+ [MAIN-PLACE] İNGİLİZCE | ZEBRA | Perşembe | P3,4 | 2h | 0→2/2
+ [MAIN-2H-FB] İNGİLİZCE | ZEBRA | Pazartesi | P4,10 | 0→2/2
+ [MAIN-SKIP] İNGİLİZCE | ZEBRA | blockLength=2 | taskId=cls-zebra-sub-zebra-catherine-oncel-ingilizce-teach-catherine-oncel-dist-3 | REASON: No available slot found
+ [MAIN-SKIP] İNGİLİZCE | ZEBRA | blockLength=2 | taskId=cls-zebra-sub-zebra-catherine-oncel-ingilizce-teach-catherine-oncel-dist-4 | REASON: No available slot found
+ [MAIN-PLACE] ÇİFT DİLLİ DERSLER | PANDA | Salı | P6,7 | 2h | 0→2/2
+ [MAIN-PLACE] ÇİFT DİLLİ DERSLER | PANDA | Perşembe | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] SERBEST OYUN | PANDA | Çarşamba | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] SERBEST OYUN | PANDA | Pazartesi | P6,7 | 2h | 0→2/2
+ [MAIN-PLACE] SERBEST OYUN | PANDA | Cuma | P1,2 | 2h | 0→2/2
+ [MAIN-2H-FB] SERBEST OYUN | PANDA | Salı | P1,2 | 0→2/2
+ [MAIN-2H-FB] SERBEST OYUN | PANDA | Perşembe | P3,4 | 0→2/2
+ [MAIN-2H-FB] BAHÇE | PANDA | Pazartesi | P1,4 | 0→2/2
+ [MAIN-2H-FB] BAHÇE | PANDA | Salı | P4,8 | 0→2/2
+ [MAIN-2H-FB] SINIF ÖĞRETMENİ | PANDA | Pazartesi | P8,9 | 0→2/2
+ [MAIN-2H-FB] SINIF ÖĞRETMENİ | PANDA | Salı | P9,10 | 0→2/2
+ [MAIN-2H-FB] SINIF ÖĞRETMENİ | PANDA | Çarşamba | P4,8 | 0→2/2
+ [MAIN-PLACE] BALE | PANDA | Cuma | P6,7 | 2h | 0→2/2
+ [MAIN-PLACE] İNGİLİZCE | PANDA | Cuma | P8,9 | 2h | 0→2/2
+ [MAIN-PLACE] İNGİLİZCE | PANDA | Perşembe | P9,10 | 2h | 0→2/2
+ [MAIN-SKIP] İNGİLİZCE | PANDA | blockLength=2 | taskId=cls-panda-sub-panda-aysu-bilgi-ingilizce-teach-aysu-bilgi-dist-2 | REASON: No available slot found
+ [MAIN-SKIP] İNGİLİZCE | PANDA | blockLength=2 | taskId=cls-panda-sub-panda-aysu-bilgi-ingilizce-teach-aysu-bilgi-dist-3 | REASON: No available slot found
+ [MAIN-PLACE] ÇİFT DİLLİ DERS | KOALA | Salı | P8,9 | 2h | 0→2/2
+ [MAIN-PLACE] SERBEST OYUN | KOALA | Cuma | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] SERBEST OYUN | KOALA | Çarşamba | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] BAHÇE | KOALA | Pazartesi | P8,9 | 2h | 0→2/2
+ [MAIN-PLACE] BAHÇE | KOALA | Perşembe | P6,7 | 2h | 0→2/2
+ [MAIN-3H-FB] SINIF ÖĞRETMENİ | KOALA | Salı | P1,2,3 | 0→3/3
+ [MAIN-3H-FB] SINIF ÖĞRETMENİ | KOALA | Çarşamba | P9,10,2 | 0→3/3
+ [MAIN-2H-FB] SINIF ÖĞRETMENİ | KOALA | Pazartesi | P7,10 | 0→2/3
+ [MAIN-2H-FB] SINIF ÖĞRETMENİ | KOALA | Perşembe | P1,2 | 0→2/3
+ [MAIN-2H-FB] SINIF ÖĞRETMENİ | KOALA | Cuma | P1,2 | 0→2/3
+ [MAIN-PLACE] ÇİFT DİLLİ DERS | KOALA | Cuma | P3,4 | 2h | 0→2/2
+ [MAIN-PLACE] İNGİLİZCE | KOALA | Salı | P6,7 | 2h | 0→2/2
+ [MAIN-PLACE] İNGİLİZCE | KOALA | Perşembe | P9,10 | 2h | 0→2/2
+ [MAIN-2H-FB] İNGİLİZCE | KOALA | Cuma | P9,10 | 0→2/2
+ [MAIN-SKIP] İNGİLİZCE | KOALA | blockLength=2 | taskId=cls-koala-sub-koala-catherine-oncel-ingilizce-teach-catherine-oncel-dist-3 | REASON: No available slot found
+ [MAIN-SKIP] İNGİLİZCE | KOALA | blockLength=2 | taskId=cls-koala-sub-koala-catherine-oncel-ingilizce-teach-catherine-oncel-dist-4 | REASON: No available slot found
+ [MAIN-PLACE] LANG.SKILLS | 8B | Perşembe | P4,5 | 2h | 0→2/2
+ [MAIN-PLACE] LANG.SKILLS | 8B | Salı | P4,5 | 2h | 0→2/2
+ [MAIN-PLACE] LANG.SKILLS | 8B | Çarşamba | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 8B | Salı | P2,3 | 2h | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 8B | Cuma | P8,9 | 2h | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 8B | Pazartesi | P8,9 | 2h | 0→2/2
+ [MAIN-PLACE] MATEMATİK | 8B | Perşembe | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] MATEMATİK | 8B | Salı | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] MATEMATİK | 8B | Pazartesi | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] MATEMATİK | 8B | Cuma | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] FEN BİLİMLERİ | 8B | Perşembe | P2,3 | 2h | 0→2/2
+ [MAIN-PLACE] FEN BİLİMLERİ | 8B | Salı | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] FEN BİLİMLERİ | 8B | Cuma | P3,4 | 2h | 0→2/2
+ [MAIN-PLACE] SOSYAL BİLGİLER | 8B | Perşembe | P9,10 | 2h | 0→2/2
+ [MAIN-2H-FB] SOSYAL BİLGİLER | 8B | Pazartesi | P5,7 | 0→2/2
+ [MAIN-2H-FB] DİN KÜLTÜRÜ | 8B | Cuma | P5,7 | 0→2/2
+ [MAIN-PLACE] LANG.SKILLS | 8A | Cuma | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] LANG.SKILLS | 8A | Pazartesi | P3,4 | 2h | 0→2/2
+ [MAIN-PLACE] LANG.SKILLS | 8A | Salı | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 8A | Çarşamba | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 8A | Perşembe | P4,5 | 2h | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 8A | Pazartesi | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] MATEMATİK | 8A | Cuma | P3,4 | 2h | 0→2/2
+ [MAIN-PLACE] MATEMATİK | 8A | Perşembe | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] MATEMATİK | 8A | Salı | P4,5 | 2h | 0→2/2
+ [MAIN-PLACE] MATEMATİK | 8A | Pazartesi | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] FEN BİLİMLERİ | 8A | Pazartesi | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] FEN BİLİMLERİ | 8A | Salı | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] FEN BİLİMLERİ | 8A | Cuma | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] SOSYAL BİLGİLER | 8A | Cuma | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] SOSYAL BİLGİLER | 8A | Perşembe | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] DİN KÜLTÜRÜ | 8A | Perşembe | P2,3 | 2h | 0→2/2
+ [MAIN-PLACE] LITERATURE | 7C | Pazartesi | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] LANG.SKILLS | 7C | Pazartesi | P4,5 | 2h | 0→2/2
+ [MAIN-PLACE] LANG.SKILLS | 7C | Çarşamba | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] LANG.SKILLS | 7C | Cuma | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 7C | Cuma | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 7C | Çarşamba | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] MATEMATİK | 7C | Salı | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] MATEMATİK | 7C | Cuma | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] MATEMATİK | 7C | Perşembe | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] FEN BİLİMLERİ | 7C | Salı | P3,4 | 2h | 0→2/2
+ [MAIN-PLACE] FEN BİLİMLERİ | 7C | Pazartesi | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] FEN BİLİMLERİ | 7C | Perşembe | P4,5 | 2h | 0→2/2
+ [MAIN-PLACE] SOSYAL BİLGİLER | 7C | Perşembe | P2,3 | 2h | 0→2/2
+ [MAIN-PLACE] SOSYAL BİLGİLER | 7C | Salı | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] DİN KÜLTÜRÜ | 7C | Salı | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] LANG.SKILLS | 7B | Pazartesi | P8,9 | 2h | 0→2/2
+ [MAIN-PLACE] LANG.SKILLS | 7B | Çarşamba | P3,4 | 2h | 0→2/2
+ [MAIN-PLACE] LANG.SKILLS | 7B | Cuma | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] LITERATURE | 7B | Salı | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 7B | Salı | P8,9 | 2h | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 7B | Çarşamba | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] MATEMATİK | 7B | Cuma | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] MATEMATİK | 7B | Çarşamba | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] MATEMATİK | 7B | Perşembe | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] FEN BİLİMLERİ | 7B | Perşembe | P4,5 | 2h | 0→2/2
+ [MAIN-PLACE] FEN BİLİMLERİ | 7B | Salı | P3,4 | 2h | 0→2/2
+ [MAIN-PLACE] FEN BİLİMLERİ | 7B | Çarşamba | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] SOSYAL BİLGİLER | 7B | Perşembe | P9,10 | 2h | 0→2/2
+ [MAIN-2H-FB] SOSYAL BİLGİLER | 7B | Pazartesi | P7,10 | 0→2/2
+ [MAIN-2H-FB] DİN KÜLTÜRÜ | 7B | Salı | P5,7 | 0→2/2
+ [MAIN-PLACE] LANG.SKILLS | 7A | Salı | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] LANG.SKILLS | 7A | Perşembe | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] LANG.SKILLS | 7A | Pazartesi | P2,3 | 2h | 0→2/2
+ [MAIN-PLACE] LITERATURE | 7A | Cuma | P4,5 | 2h | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 7A | Pazartesi | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 7A | Perşembe | P3,4 | 2h | 0→2/2
+ [MAIN-PLACE] MATEMATİK | 7A | Pazartesi | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] MATEMATİK | 7A | Salı | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] MATEMATİK | 7A | Çarşamba | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] FEN BİLİMLERİ | 7A | Çarşamba | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] FEN BİLİMLERİ | 7A | Perşembe | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] FEN BİLİMLERİ | 7A | Pazartesi | P4,5 | 2h | 0→2/2
+ [MAIN-PLACE] SOSYAL BİLGİLER | 7A | Cuma | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] SOSYAL BİLGİLER | 7A | Çarşamba | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] DİN KÜLTÜRÜ | 7A | Cuma | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] LITERATURE | 6D | Salı | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] LITERATURE | 6D | Perşembe | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] LANG.SKILLS | 6D | Çarşamba | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] LANG.SKILLS | 6D | Cuma | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] LANG.SKILLS | 6D | Salı | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 6D | Cuma | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 6D | Pazartesi | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 6D | Çarşamba | P4,5 | 2h | 0→2/2
+ [MAIN-PLACE] MATEMATİK | 6D | Cuma | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] MATEMATİK | 6D | Pazartesi | P2,3 | 2h | 0→2/2
+ [MAIN-PLACE] MATEMATİK | 6D | Çarşamba | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] FEN BİLİMLERİ | 6D | Pazartesi | P4,5 | 2h | 0→2/2
+ [MAIN-PLACE] FEN BİLİMLERİ | 6D | Salı | P7,8 | 2h | 0→2/2
+ [MAIN-2H-FB] SOSYAL BİLGİLER | 6D | Pazartesi | P1,8 | 0→2/2
+ [MAIN-PLACE] LITERATURE | 6C | Salı | P4,5 | 2h | 0→2/2
+ [MAIN-PLACE] LITERATURE | 6C | Cuma | P8,9 | 2h | 0→2/2
+ [MAIN-PLACE] LANG.SKILLS | 6C | Salı | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] LANG.SKILLS | 6C | Çarşamba | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] LANG.SKILLS | 6C | Cuma | P4,5 | 2h | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 6C | Perşembe | P9,10 | 2h | 0→2/2
+ [MAIN-2H-FB] TÜRKÇE | 6C | Salı | P1,10 | 0→2/2
+ [MAIN-SKIP] TÜRKÇE | 6C | blockLength=2 | taskId=cls-6c-sub-6c-harun-coskun-turkce-teach-harun-coskun-dist-2 | REASON: No available slot found
+ [MAIN-PLACE] MATEMATİK | 6C | Perşembe | P4,5 | 2h | 0→2/2
+ [MAIN-PLACE] MATEMATİK | 6C | Çarşamba | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] MATEMATİK | 6C | Pazartesi | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] FEN BİLİMLERİ | 6C | Çarşamba | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] FEN BİLİMLERİ | 6C | Pazartesi | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] SOSYAL BİLGİLER | 6C | Çarşamba | P3,4 | 2h | 0→2/2
+ [MAIN-PLACE] LITERATURE | 6B | Perşembe | P3,4 | 2h | 0→2/2
+ [MAIN-PLACE] LITERATURE | 6B | Çarşamba | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] LANG.SKILLS | 6B | Cuma | P8,9 | 2h | 0→2/2
+ [MAIN-PLACE] LANG.SKILLS | 6B | Çarşamba | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] LANG.SKILLS | 6B | Pazartesi | P2,3 | 2h | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 6B | Perşembe | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 6B | Salı | P4,5 | 2h | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 6B | Çarşamba | P4,5 | 2h | 0→2/2
+ [MAIN-PLACE] MATEMATİK | 6B | Pazartesi | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] MATEMATİK | 6B | Salı | P9,10 | 2h | 0→2/2
+ [MAIN-2H-FB] MATEMATİK | 6B | Cuma | P7,10 | 0→2/2
+ [MAIN-PLACE] FEN BİLİMLERİ | 6B | Pazartesi | P9,10 | 2h | 0→2/2
+ [MAIN-SKIP] FEN BİLİMLERİ | 6B | blockLength=2 | taskId=cls-6b-sub-6b-gulenay-cakiroglu-fen-bilimleri-teach-gulenay-cakiroglu-dist-1 | REASON: No available slot found
+ [MAIN-PLACE] SOSYAL BİLGİLER | 6B | Salı | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] LITERATURE | 6A | Cuma | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] LITERATURE | 6A | Pazartesi | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] LANG.SKILLS | 6A | Perşembe | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] LANG.SKILLS | 6A | Pazartesi | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] LANG.SKILLS | 6A | Çarşamba | P3,4 | 2h | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 6A | Cuma | P4,5 | 2h | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 6A | Pazartesi | P3,4 | 2h | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 6A | Çarşamba | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] MATEMATİK | 6A | Çarşamba | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] MATEMATİK | 6A | Perşembe | P4,5 | 2h | 0→2/2
+ [MAIN-PLACE] MATEMATİK | 6A | Cuma | P8,9 | 2h | 0→2/2
+ [MAIN-2H-FB] FEN BİLİMLERİ | 6A | Salı | P5,10 | 0→2/2
+ [MAIN-2H-FB] FEN BİLİMLERİ | 6A | Cuma | P3,7 | 0→2/2
+ [MAIN-SKIP] SOSYAL BİLGİLER | 6A | blockLength=2 | taskId=cls-6a-sub-6a-sevda-altinok-gul-sosyal-bilgiler-teach-sevda-altinok-gul-dist-0 | REASON: No available slot found
+ [MAIN-PLACE] ENGLISH ELECTIVE | 5D | Salı | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] LANG.SKILLS | 5D | Salı | P4,5 | 2h | 0→2/2
+ [MAIN-PLACE] LANG.SKILLS | 5D | Perşembe | P3,4 | 2h | 0→2/2
+ [MAIN-PLACE] LANG.SKILLS | 5D | Çarşamba | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] LITERATURE | 5D | Cuma | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] WRITING | 5D | Salı | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 5D | Pazartesi | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 5D | Salı | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 5D | Cuma | P2,3 | 2h | 0→2/2
+ [MAIN-2H-FB] MATEMATİK | 5D | Pazartesi | P5,7 | 0→2/2
+ [MAIN-SKIP] MATEMATİK | 5D | blockLength=2 | taskId=cls-5d-sub-5d-isilay-alkan-matematik-teach-isilay-alkan-dist-1 | REASON: No available slot found
+ [MAIN-PLACE] FEN BİLİMLERİ | 5D | Cuma | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] FEN BİLİMLERİ | 5D | Çarşamba | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] SOSYAL BİLGİLER | 5D | Çarşamba | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] ENGLISH ELECTIVE | 5C | Perşembe | P3,4 | 2h | 0→2/2
+ [MAIN-PLACE] LANG.SKILLS | 5C | Pazartesi | P4,5 | 2h | 0→2/2
+ [MAIN-PLACE] LANG.SKILLS | 5C | Salı | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] LANG.SKILLS | 5C | Cuma | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] LITERATURE | 5C | Çarşamba | P2,3 | 2h | 0→2/2
+ [MAIN-PLACE] WRITING | 5C | Perşembe | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 5C | Perşembe | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 5C | Pazartesi | P8,9 | 2h | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 5C | Çarşamba | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] MATEMATİK | 5C | Cuma | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] MATEMATİK | 5C | Çarşamba | P4,5 | 2h | 0→2/2
+ [MAIN-PLACE] FEN BİLİMLERİ | 5C | Cuma | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] FEN BİLİMLERİ | 5C | Pazartesi | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] SOSYAL BİLGİLER | 5C | Çarşamba | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] LANG.SKILLS | 5B | Salı | P2,3 | 2h | 0→2/2
+ [MAIN-PLACE] LANG.SKILLS | 5B | Perşembe | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] LANG.SKILLS | 5B | Pazartesi | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] LITERATURE | 5B | Pazartesi | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] WRITING | 5B | Perşembe | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] ENGLISH ELECTIVE | 5B | Çarşamba | P4,5 | 2h | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 5B | Cuma | P4,5 | 2h | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 5B | Salı | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 5B | Pazartesi | P4,5 | 2h | 0→2/2
+ [MAIN-PLACE] MATEMATİK | 5B | Salı | P4,5 | 2h | 0→2/2
+ [MAIN-PLACE] MATEMATİK | 5B | Cuma | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] FEN BİLİMLERİ | 5B | Çarşamba | P8,9 | 2h | 0→2/2
+ [MAIN-PLACE] FEN BİLİMLERİ | 5B | Cuma | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] SOSYAL BİLGİLER | 5B | Cuma | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] LANG.SKILLS | 5A | Cuma | P3,4 | 2h | 0→2/2
+ [MAIN-PLACE] LANG.SKILLS | 5A | Çarşamba | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] LANG.SKILLS | 5A | Salı | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] LITERATURE | 5A | Çarşamba | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] WRITING | 5A | Pazartesi | P3,4 | 2h | 0→2/2
+ [MAIN-PLACE] ENGLISH ELECTIVE | 5A | Cuma | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 5A | Çarşamba | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 5A | Cuma | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 5A | Salı | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] MATEMATİK | 5A | Perşembe | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] MATEMATİK | 5A | Salı | P2,3 | 2h | 0→2/2
+ [MAIN-2H-FB] FEN BİLİMLERİ | 5A | Pazartesi | P5,10 | 0→2/2
+ [MAIN-SKIP] FEN BİLİMLERİ | 5A | blockLength=2 | taskId=cls-5a-sub-5a-havva-ebru-mercan-fen-bilimleri-teach-havva-ebru-mercan-dist-1 | REASON: No available slot found
+ [MAIN-PLACE] SOSYAL BİLGİLER | 5A | Pazartesi | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 4C | Pazartesi | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 4C | Perşembe | P6,7 | 2h | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 4C | Çarşamba | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 4C | Salı | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] MATEMATİK | 4C | Cuma | P2,3 | 2h | 0→2/2
+ [MAIN-PLACE] MATEMATİK | 4C | Çarşamba | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] FEN BİLİMLERİ | 4C | Perşembe | P3,4 | 2h | 0→2/2
+ [MAIN-PLACE] SOSYAL BİLGİLER | 4C | Pazartesi | P2,3 | 2h | 0→2/2
+ [MAIN-PLACE] DİN/TRAFİK/İNSAN HAKLARI | 4C | Cuma | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] LANG.SKILLS | 4C | Salı | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] LANG.SKILLS | 4C | Perşembe | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] LANG.SKILLS | 4C | Çarşamba | P3,4 | 2h | 0→2/2
+ [MAIN-2H-FB] LANG.SKILLS | 4C | Cuma | P1,4 | 0→2/2
+ [MAIN-PLACE] LITERATURE | 4C | Çarşamba | P9,10 | 2h | 0→2/2
+ [MAIN-2H-FB] LITERATURE | 4C | Salı | P1,4 | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 4B | Çarşamba | P8,9 | 2h | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 4B | Perşembe | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 4B | Pazartesi | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 4B | Salı | P3,4 | 2h | 0→2/2
+ [MAIN-PLACE] MATEMATİK | 4B | Cuma | P2,3 | 2h | 0→2/2
+ [MAIN-PLACE] MATEMATİK | 4B | Salı | P8,9 | 2h | 0→2/2
+ [MAIN-PLACE] FEN BİLİMLERİ | 4B | Perşembe | P6,7 | 2h | 0→2/2
+ [MAIN-PLACE] SOSYAL BİLGİLER | 4B | Cuma | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] DİN/TRAFİK/İNSAN HAKLARI | 4B | Pazartesi | P8,9 | 2h | 0→2/2
+ [MAIN-PLACE] LANG.SKILLS | 4B | Pazartesi | P3,4 | 2h | 0→2/2
+ [MAIN-PLACE] LANG.SKILLS | 4B | Cuma | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] LANG.SKILLS | 4B | Çarşamba | P6,7 | 2h | 0→2/2
+ [MAIN-PLACE] LANG.SKILLS | 4B | Perşembe | P3,4 | 2h | 0→2/2
+ [MAIN-2H-FB] LITERATURE | 4B | Salı | P2,10 | 0→2/2
+ [MAIN-2H-FB] LITERATURE | 4B | Çarşamba | P1,4 | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 4A | Pazartesi | P6,7 | 2h | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 4A | Çarşamba | P6,7 | 2h | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 4A | Salı | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 4A | Cuma | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] MATEMATİK | 4A | Perşembe | P2,3 | 2h | 0→2/2
+ [MAIN-PLACE] MATEMATİK | 4A | Pazartesi | P2,3 | 2h | 0→2/2
+ [MAIN-PLACE] FEN BİLİMLERİ | 4A | Cuma | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] SOSYAL BİLGİLER | 4A | Çarşamba | P3,4 | 2h | 0→2/2
+ [MAIN-PLACE] DİN/TRAFİK/İNSAN HAKLARI | 4A | Pazartesi | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] LANG.SKILLS | 4A | Cuma | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] LANG.SKILLS | 4A | Çarşamba | P9,10 | 2h | 0→2/2
+ [MAIN-2H-FB] LANG.SKILLS | 4A | Pazartesi | P1,4 | 0→2/2
+ [MAIN-2H-FB] LANG.SKILLS | 4A | Salı | P4,8 | 0→2/2
+ [MAIN-2H-FB] LITERATURE | 4A | Perşembe | P1,4 | 0→2/2
+ [MAIN-SKIP] LITERATURE | 4A | blockLength=2 | taskId=cls-4a-sub-4a-oya-balcik-literature-teach-oya-balcik-dist-1 | REASON: No available slot found
+ [MAIN-PLACE] İNGİLİZCE | 3B | Perşembe | P6,7 | 2h | 0→2/2
+ [MAIN-PLACE] İNGİLİZCE | 3B | Pazartesi | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] İNGİLİZCE | 3B | Salı | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] İNGİLİZCE | 3B | Cuma | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] ENGLISH ELECTIVE | 3B | Salı | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] ENGLISH ELECTIVE | 3B | Pazartesi | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 3B | Perşembe | P3,4 | 2h | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 3B | Çarşamba | P2,3 | 2h | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 3B | Cuma | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 3B | Salı | P3,4 | 2h | 0→2/2
+ [MAIN-2H-FB] TÜRKÇE | 3B | Pazartesi | P1,4 | 0→2/2
+ [MAIN-PLACE] MATEMATİK | 3B | Salı | P6,7 | 2h | 0→2/2
+ [MAIN-PLACE] MATEMATİK | 3B | Çarşamba | P6,7 | 2h | 0→2/2
+ [MAIN-PLACE] HAYAT BİLGİSİ | 3B | Çarşamba | P9,10 | 2h | 0→2/2
+ [MAIN-2H-FB] FEN BİLİMLERİ | 3B | Çarşamba | P1,8 | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 3A | Salı | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 3A | Çarşamba | P8,9 | 2h | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 3A | Cuma | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 3A | Pazartesi | P3,4 | 2h | 0→2/2
+ [MAIN-PLACE] TÜRKÇE | 3A | Perşembe | P3,4 | 2h | 0→2/2
+ [MAIN-PLACE] MATEMATİK | 3A | Çarşamba | P2,3 | 2h | 0→2/2
+ [MAIN-PLACE] MATEMATİK | 3A | Pazartesi | P8,9 | 2h | 0→2/2
+ [MAIN-PLACE] HAYAT BİLGİSİ | 3A | Perşembe | P6,7 | 2h | 0→2/2
+ [MAIN-PLACE] FEN BİLİMLERİ | 3A | Cuma | P3,4 | 2h | 0→2/2
+ [MAIN-PLACE] İNGİLİZCE | 3A | Perşembe | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] İNGİLİZCE | 3A | Pazartesi | P6,7 | 2h | 0→2/2
+ [MAIN-2H-FB] İNGİLİZCE | 3A | Çarşamba | P1,7 | 0→2/2
+ [MAIN-SKIP] İNGİLİZCE | 3A | blockLength=2 | taskId=cls-3a-sub-3a-didem-topcu-ingilizce-teach-didem-topcu-dist-3 | REASON: No available slot found
+ [MAIN-PLACE] ENGLISH ELECTIVE | 3A | Cuma | P6,7 | 2h | 0→2/2
+ [MAIN-PLACE] ENGLISH ELECTIVE | 3A | Pazartesi | P1,2 | 2h | 0→2/2
+ [MAIN-3H-FB] TÜRKÇE | 2B | Pazartesi | P3,4,1 | 0→3/3
+ [MAIN-3H-FB] TÜRKÇE | 2B | Salı | P3,4,6 | 0→3/3
+ [MAIN-PLACE] TÜRKÇE | 2B | Çarşamba | P9,10 | 2h | 0→2/3
+ [MAIN-PLACE] TÜRKÇE | 2B | Perşembe | P6,7 | 2h | 0→2/3
+ [MAIN-PLACE] TÜRKÇE | 2B | Cuma | P7,8 | 2h | 0→2/3
+ [MAIN-PLACE] MATEMATİK | 2B | Perşembe | P3,4 | 2h | 0→2/2
+ [MAIN-PLACE] MATEMATİK | 2B | Cuma | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] HAYAT BİLGİSİ | 2B | Çarşamba | P2,3 | 2h | 0→2/2
+ [MAIN-PLACE] HAYAT BİLGİSİ | 2B | Salı | P8,9 | 2h | 0→2/2
+ [MAIN-PLACE] ENGLISH ELECTIVE | 2B | Cuma | P9,10 | 2h | 0→2/2
+ [MAIN-2H-FB] ENGLISH ELECTIVE | 2B | Pazartesi | P6,10 | 0→2/2
+ [MAIN-PLACE] İNGİLİZCE | 2B | Cuma | P3,4 | 2h | 0→2/2
+ [MAIN-2H-FB] İNGİLİZCE | 2B | Salı | P7,10 | 0→2/2
+ [MAIN-2H-FB] İNGİLİZCE | 2B | Çarşamba | P1,4 | 0→2/2
+ [MAIN-SKIP] İNGİLİZCE | 2B | blockLength=2 | taskId=cls-2b-sub-2b-simge-tasdemir-ingilizce-teach-simge-tasdemir-dist-3 | REASON: No available slot found
+ [MAIN-3H-FB] TÜRKÇE | 2A | Pazartesi | P2,3,4 | 0→3/3
+ [MAIN-3H-FB] TÜRKÇE | 2A | Salı | P1,2,3 | 0→3/3
+ [MAIN-PLACE] TÜRKÇE | 2A | Çarşamba | P1,2 | 2h | 0→2/3
+ [MAIN-PLACE] TÜRKÇE | 2A | Cuma | P1,2 | 2h | 0→2/3
+ [MAIN-PLACE] TÜRKÇE | 2A | Perşembe | P7,8 | 2h | 0→2/3
+ [MAIN-PLACE] MATEMATİK | 2A | Cuma | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] MATEMATİK | 2A | Salı | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] HAYAT BİLGİSİ | 2A | Pazartesi | P7,8 | 2h | 0→2/2
+ [MAIN-2H-FB] HAYAT BİLGİSİ | 2A | Salı | P4,7 | 0→2/2
+ [MAIN-PLACE] ENGLISH ELECTIVE | 2A | Çarşamba | P3,4 | 2h | 0→2/2
+ [MAIN-PLACE] ENGLISH ELECTIVE | 2A | Cuma | P3,4 | 2h | 0→2/2
+ [MAIN-PLACE] İNGİLİZCE | 2A | Cuma | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] İNGİLİZCE | 2A | Pazartesi | P9,10 | 2h | 0→2/2
+ [MAIN-SKIP] İNGİLİZCE | 2A | blockLength=2 | taskId=cls-2a-sub-2a-simge-tasdemir-ingilizce-teach-simge-tasdemir-dist-2 | REASON: No available slot found
+ [MAIN-SKIP] İNGİLİZCE | 2A | blockLength=2 | taskId=cls-2a-sub-2a-simge-tasdemir-ingilizce-teach-simge-tasdemir-dist-3 | REASON: No available slot found
+ [MAIN-3H-FB] TÜRKÇE | 1C | Pazartesi | P1,2,3 | 0→3/3
+ [MAIN-3H-FB] TÜRKÇE | 1C | Salı | P3,4,1 | 0→3/3
+ [MAIN-PLACE] TÜRKÇE | 1C | Çarşamba | P9,10 | 2h | 0→2/3
+ [MAIN-PLACE] TÜRKÇE | 1C | Perşembe | P1,2 | 2h | 0→2/3
+ [MAIN-2H-FB] TÜRKÇE | 1C | Cuma | P3,8 | 0→2/3
+ [MAIN-PLACE] MATEMATİK | 1C | Çarşamba | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] MATEMATİK | 1C | Perşembe | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] HAYAT BİLGİSİ | 1C | Salı | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] HAYAT BİLGİSİ | 1C | Pazartesi | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] ENGLISH ELECTIVE | 1C | Salı | P6,7 | 2h | 0→2/2
+ [MAIN-PLACE] ENGLISH ELECTIVE | 1C | Pazartesi | P9,10 | 2h | 0→2/2
+ [MAIN-SKIP] İNGİLİZCE | 1C | blockLength=2 | taskId=cls-1c-sub-1c-elif-saracoglu-ingilizce-teach-elif-saracoglu-dist-0 | REASON: No available slot found
+ [MAIN-SKIP] İNGİLİZCE | 1C | blockLength=2 | taskId=cls-1c-sub-1c-elif-saracoglu-ingilizce-teach-elif-saracoglu-dist-1 | REASON: No available slot found
+ [MAIN-SKIP] İNGİLİZCE | 1C | blockLength=2 | taskId=cls-1c-sub-1c-elif-saracoglu-ingilizce-teach-elif-saracoglu-dist-2 | REASON: No available slot found
+ [MAIN-SKIP] İNGİLİZCE | 1C | blockLength=2 | taskId=cls-1c-sub-1c-elif-saracoglu-ingilizce-teach-elif-saracoglu-dist-3 | REASON: No available slot found
+ [MAIN-3H-FB] TÜRKÇE | 1B | Salı | P1,2,3 | 0→3/3
+ [MAIN-3H-FB] TÜRKÇE | 1B | Çarşamba | P1,2,3 | 0→3/3
+ [MAIN-PLACE] TÜRKÇE | 1B | Cuma | P2,3 | 2h | 0→2/3
+ [MAIN-PLACE] TÜRKÇE | 1B | Perşembe | P1,2 | 2h | 0→2/3
+ [MAIN-2H-FB] TÜRKÇE | 1B | Pazartesi | P4,8 | 0→2/3
+ [MAIN-PLACE] MATEMATİK | 1B | Perşembe | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] MATEMATİK | 1B | Cuma | P9,10 | 2h | 0→2/2
+ [MAIN-PLACE] HAYAT BİLGİSİ | 1B | Çarşamba | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] HAYAT BİLGİSİ | 1B | Salı | P8,9 | 2h | 0→2/2
+ [MAIN-PLACE] İNGİLİZCE | 1B | Salı | P6,7 | 2h | 0→2/2
+ [MAIN-PLACE] İNGİLİZCE | 1B | Çarşamba | P9,10 | 2h | 0→2/2
+ [MAIN-2H-FB] İNGİLİZCE | 1B | Perşembe | P4,6 | 0→2/2
+ [MAIN-2H-FB] İNGİLİZCE | 1B | Cuma | P6,8 | 0→2/2
+ [MAIN-2H-FB] ENGLISH ELECTIVE | 1B | Salı | P4,10 | 0→2/2
+ [MAIN-2H-FB] ENGLISH ELECTIVE | 1B | Çarşamba | P4,6 | 0→2/2
+ [MAIN-3H-FB] TÜRKÇE | 1A | Pazartesi | P1,2,3 | 0→3/3
+ [MAIN-3H-FB] TÜRKÇE | 1A | Salı | P6,7,1 | 0→3/3
+ [MAIN-PLACE] TÜRKÇE | 1A | Cuma | P8,9 | 2h | 0→2/3
+ [MAIN-PLACE] TÜRKÇE | 1A | Perşembe | P1,2 | 2h | 0→2/3
+ [MAIN-PLACE] TÜRKÇE | 1A | Çarşamba | P9,10 | 2h | 0→2/3
+ [MAIN-PLACE] MATEMATİK | 1A | Perşembe | P7,8 | 2h | 0→2/2
+ [MAIN-PLACE] MATEMATİK | 1A | Cuma | P1,2 | 2h | 0→2/2
+ [MAIN-PLACE] HAYAT BİLGİSİ | 1A | Çarşamba | P6,7 | 2h | 0→2/2
+ [MAIN-PLACE] HAYAT BİLGİSİ | 1A | Pazartesi | P8,9 | 2h | 0→2/2
+ [MAIN-PLACE] İNGİLİZCE | 1A | Çarşamba | P1,2 | 2h | 0→2/2
+ [MAIN-2H-FB] İNGİLİZCE | 1A | Pazartesi | P4,7 | 0→2/2
+ [MAIN-SKIP] İNGİLİZCE | 1A | blockLength=2 | taskId=cls-1a-sub-1a-zeyneb-sarac-ingilizce-teach-zeyneb-sarac-dist-2 | REASON: No available slot found
+ [MAIN-SKIP] İNGİLİZCE | 1A | blockLength=2 | taskId=cls-1a-sub-1a-zeyneb-sarac-ingilizce-teach-zeyneb-sarac-dist-3 | REASON: No available slot found
+ [MAIN-PLACE] ENGLISH ELECTIVE | 1A | Cuma | P6,7 | 2h | 0→2/2
+ [MAIN-SKIP] ENGLISH ELECTIVE | 1A | blockLength=2 | taskId=cls-1a-sub-1a-aphivan-celikbasoglu-english-elective-teach-aphivan-celikbasoglu-dist-1 | REASON: No available slot found
+ [MAIN-SKIP] SERBEST OYUN | ZEBRA | blockLength=1 | taskId=cls-zebra-sub-zebra-arzu-sapoglu-serbest-oyun-teach-arzu-sapoglu-dist-2 | REASON: No available slot found
+ [MAIN-SKIP] BAHÇE | ZEBRA | blockLength=1 | taskId=cls-zebra-sub-zebra-arzu-sapoglu-bahce-teach-arzu-sapoglu-dist-2 | REASON: No available slot found
+ [MAIN-SKIP] ÇİFT DİLLİ DERSLER | PANDA | blockLength=1 | taskId=cls-panda-sub-panda-nazan-kaya-cift-dilli-dersler-teach-nazan-kaya-dist-2 | REASON: No available slot found
+ [MAIN-SKIP] BAHÇE | PANDA | blockLength=1 | taskId=cls-panda-sub-panda-nazan-kaya-bahce-teach-nazan-kaya-dist-2 | REASON: No available slot found
+ [MAIN-SKIP] SINIF ÖĞRETMENİ | PANDA | blockLength=1 | taskId=cls-panda-sub-panda-nazan-kaya-sinif-ogretmeni-teach-nazan-kaya-dist-3 | REASON: No available slot found
+ [MAIN-SKIP] SERBEST OYUN | KOALA | blockLength=1 | taskId=cls-koala-sub-koala-elif-akilber-serbest-oyun-teach-elif-akilber-dist-2 | REASON: No available slot found
+ [MAIN-SKIP] BAHÇE | KOALA | blockLength=1 | taskId=cls-koala-sub-koala-elif-akilber-bahce-teach-elif-akilber-dist-2 | REASON: No available slot found
+ [MAIN-PLACE] LANG.SKILLS | 8B | Cuma | P10 | 1h | 0→1/2
+ [MAIN-PLACE] FEN BİLİMLERİ | 8B | Çarşamba | P3 | 1h | 0→1/2
+ [MAIN-PLACE] SOSYAL BİLGİLER | 8B | Salı | P1 | 1h | 0→1/2
+ [MAIN-PLACE] DİN KÜLTÜRÜ | 8B | Pazartesi | P10 | 1h | 0→1/2
+ [MAIN-PLACE] REHBERLİK | 8B | Perşembe | P1 | 1h | 0→1/1
+ [MAIN-PLACE] LANG.SKILLS | 8A | Perşembe | P1 | 1h | 0→1/2
+ [MAIN-SKIP] FEN BİLİMLERİ | 8A | blockLength=1 | taskId=cls-8a-sub-8a-ayca-ulucan-fen-bilimleri-teach-ayca-ulucan-dist-3 | REASON: No available slot found
+ [MAIN-SKIP] SOSYAL BİLGİLER | 8A | blockLength=1 | taskId=cls-8a-sub-8a-sevda-altinok-gul-sosyal-bilgiler-teach-sevda-altinok-gul-dist-2 | REASON: No available slot found
+ [MAIN-PLACE] DİN KÜLTÜRÜ | 8A | Çarşamba | P3 | 1h | 0→1/2
+ [MAIN-PLACE] REHBERLİK | 8A | Salı | P1 | 1h | 0→1/1
+ [MAIN-PLACE] LITERATURE | 7C | Cuma | P5 | 1h | 0→1/2
+ [MAIN-PLACE] LANG.SKILLS | 7C | Salı | P5 | 1h | 0→1/2
+ [MAIN-PLACE] TÜRKÇE | 7C | Pazartesi | P1 | 1h | 0→1/2
+ [MAIN-PLACE] MATEMATİK | 7C | Çarşamba | P3 | 1h | 0→1/2
+scheduleGeneration.ts:1126 [MAIN-PLACE] LANG.SKILLS | 7B | Perşembe | P3 | 1h | 0→1/2
+scheduleGeneration.ts:1126 [MAIN-PLACE] LITERATURE | 7B | Çarşamba | P5 | 1h | 0→1/2
+scheduleGeneration.ts:1126 [MAIN-PLACE] TÜRKÇE | 7B | Cuma | P1 | 1h | 0→1/2
+scheduleGeneration.ts:1299 [MAIN-SKIP] MATEMATİK | 7B | blockLength=1 | taskId=cls-7b-sub-7b-isilay-alkan-matematik-teach-isilay-alkan-dist-3 | REASON: No available slot found
+scheduleGeneration.ts:1126 [MAIN-PLACE] LANG.SKILLS | 7A | Çarşamba | P5 | 1h | 0→1/2
+scheduleGeneration.ts:1126 [MAIN-PLACE] LITERATURE | 7A | Pazartesi | P1 | 1h | 0→1/2
+scheduleGeneration.ts:1299 [MAIN-SKIP] TÜRKÇE | 7A | blockLength=1 | taskId=cls-7a-sub-7a-harun-coskun-turkce-teach-harun-coskun-dist-2 | REASON: No available slot found
+scheduleGeneration.ts:1126 [MAIN-PLACE] MATEMATİK | 7A | Perşembe | P5 | 1h | 0→1/2
+scheduleGeneration.ts:1126 [MAIN-PLACE] ORACY | 6D | Pazartesi | P7 | 1h | 0→1/1
+scheduleGeneration.ts:1126 [MAIN-PLACE] LANG.SKILLS | 6D | Perşembe | P5 | 1h | 0→1/2
+scheduleGeneration.ts:1126 [MAIN-PLACE] FEN BİLİMLERİ | 6D | Çarşamba | P1 | 1h | 0→1/2
+scheduleGeneration.ts:1126 [MAIN-PLACE] SOSYAL BİLGİLER | 6D | Cuma | P3 | 1h | 0→1/2
+scheduleGeneration.ts:1126 [MAIN-PLACE] DİN KÜLTÜRÜ | 6D | Salı | P3 | 1h | 0→1/1
+scheduleGeneration.ts:1126 [MAIN-PLACE] ORACY | 6C | Perşembe | P3 | 1h | 0→1/1
+scheduleGeneration.ts:1126 [MAIN-PLACE] LANG.SKILLS | 6C | Pazartesi | P3 | 1h | 0→1/2
+scheduleGeneration.ts:1126 [MAIN-PLACE] FEN BİLİMLERİ | 6C | Cuma | P10 | 1h | 0→1/2
+scheduleGeneration.ts:1126 [MAIN-PLACE] SOSYAL BİLGİLER | 6C | Cuma | P7 | 1h | 0→1/2
+scheduleGeneration.ts:1126 [MAIN-PLACE] DİN KÜLTÜRÜ | 6C | Çarşamba | P5 | 1h | 0→1/1
+scheduleGeneration.ts:1126 [MAIN-PLACE] ORACY | 6B | Pazartesi | P4 | 1h | 0→1/1
+scheduleGeneration.ts:1126 [MAIN-PLACE] LANG.SKILLS | 6B | Perşembe | P5 | 1h | 0→1/2
+scheduleGeneration.ts:1299 [MAIN-SKIP] FEN BİLİMLERİ | 6B | blockLength=1 | taskId=cls-6b-sub-6b-gulenay-cakiroglu-fen-bilimleri-teach-gulenay-cakiroglu-dist-2 | REASON: No available slot found
+scheduleGeneration.ts:1126 [MAIN-PLACE] SOSYAL BİLGİLER | 6B | Çarşamba | P1 | 1h | 0→1/2
+scheduleGeneration.ts:1126 [MAIN-PLACE] DİN KÜLTÜRÜ | 6B | Pazartesi | P5 | 1h | 0→1/1
+scheduleGeneration.ts:1126 [MAIN-PLACE] ORACY | 6A | Salı | P7 | 1h | 0→1/1
+scheduleGeneration.ts:1299 [MAIN-SKIP] LANG.SKILLS | 6A | blockLength=1 | taskId=cls-6a-sub-6a-ozlem-bostan-langskills-teach-ozlem-bostan-dist-3 | REASON: No available slot found
+scheduleGeneration.ts:1126 [MAIN-PLACE] FEN BİLİMLERİ | 6A | Perşembe | P1 | 1h | 0→1/2
+scheduleGeneration.ts:1126 [MAIN-PLACE] SOSYAL BİLGİLER | 6A | Çarşamba | P8 | 1h | 0→1/2
+scheduleGeneration.ts:1126 [MAIN-PLACE] DİN KÜLTÜRÜ | 6A | Çarşamba | P7 | 1h | 0→1/1
+scheduleGeneration.ts:1126 [MAIN-PLACE] ENGLISH ELECTIVE | 5D | Pazartesi | P10 | 1h | 0→1/2
+scheduleGeneration.ts:1299 [MAIN-SKIP] LANG.SKILLS | 5D | blockLength=1 | taskId=cls-5d-sub-5d-evren-birkan-langskills-teach-evren-birkan-dist-3 | REASON: No available slot found
+scheduleGeneration.ts:1126 [MAIN-PLACE] LITERATURE | 5D | Perşembe | P1 | 1h | 0→1/2
+scheduleGeneration.ts:1126 [MAIN-PLACE] MATEMATİK | 5D | Salı | P3 | 1h | 0→1/2
+scheduleGeneration.ts:1126 [MAIN-PLACE] SOSYAL BİLGİLER | 5D | Perşembe | P5 | 1h | 0→1/2
+scheduleGeneration.ts:1126 [MAIN-PLACE] DİN KÜLTÜRÜ | 5D | Perşembe | P9 | 1h | 0→1/1
+scheduleGeneration.ts:1126 [MAIN-PLACE] ENGLISH ELECTIVE | 5C | Pazartesi | P7 | 1h | 0→1/2
+scheduleGeneration.ts:1126 [MAIN-PLACE] LANG.SKILLS | 5C | Çarşamba | P1 | 1h | 0→1/2
+scheduleGeneration.ts:1126 [MAIN-PLACE] LITERATURE | 5C | Salı | P3 | 1h | 0→1/2
+scheduleGeneration.ts:1299 [MAIN-SKIP] MATEMATİK | 5C | blockLength=1 | taskId=cls-5c-sub-5c-sevcan-sahin-matematik-teach-sevcan-sahin-dist-2 | REASON: No available slot found
+scheduleGeneration.ts:1126 [MAIN-PLACE] SOSYAL BİLGİLER | 5C | Pazartesi | P3 | 1h | 0→1/2
+scheduleGeneration.ts:1126 [MAIN-PLACE] DİN KÜLTÜRÜ | 5C | Perşembe | P5 | 1h | 0→1/1
+scheduleGeneration.ts:1126 [MAIN-PLACE] LANG.SKILLS | 5B | Çarşamba | P3 | 1h | 0→1/2
+scheduleGeneration.ts:1126 [MAIN-PLACE] LITERATURE | 5B | Cuma | P3 | 1h | 0→1/2
+scheduleGeneration.ts:1126 [MAIN-PLACE] ENGLISH ELECTIVE | 5B | Perşembe | P5 | 1h | 0→1/2
+scheduleGeneration.ts:1299 [MAIN-SKIP] MATEMATİK | 5B | blockLength=1 | taskId=cls-5b-sub-5b-sevcan-sahin-matematik-teach-sevcan-sahin-dist-2 | REASON: No available slot found
+scheduleGeneration.ts:1126 [MAIN-PLACE] SOSYAL BİLGİLER | 5B | Salı | P1 | 1h | 0→1/2
+scheduleGeneration.ts:1126 [MAIN-PLACE] DİN KÜLTÜRÜ | 5B | Çarşamba | P10 | 1h | 0→1/1
+scheduleGeneration.ts:1126 [MAIN-PLACE] LANG.SKILLS | 5A | Perşembe | P5 | 1h | 0→1/2
+scheduleGeneration.ts:1126 [MAIN-PLACE] LITERATURE | 5A | Salı | P1 | 1h | 0→1/2
+scheduleGeneration.ts:1299 [MAIN-SKIP] ENGLISH ELECTIVE | 5A | blockLength=1 | taskId=cls-5a-sub-5a-english-elective-ogrt-english-elective-teach-english-elective-ogrt-dist-1 | REASON: No available slot found
+scheduleGeneration.ts:1126 [MAIN-PLACE] MATEMATİK | 5A | Pazartesi | P7 | 1h | 0→1/2
+scheduleGeneration.ts:1126 [MAIN-PLACE] SOSYAL BİLGİLER | 5A | Cuma | P1 | 1h | 0→1/2
+scheduleGeneration.ts:1126 [MAIN-PLACE] DİN KÜLTÜRÜ | 5A | Çarşamba | P4 | 1h | 0→1/1
+scheduleGeneration.ts:1299 [MAIN-SKIP] MATEMATİK | 4C | blockLength=1 | taskId=cls-4c-sub-4c-oyku-benli-matematik-teach-oyku-benli-dist-2 | REASON: No available slot found
+scheduleGeneration.ts:1299 [MAIN-SKIP] FEN BİLİMLERİ | 4C | blockLength=1 | taskId=cls-4c-sub-4c-oyku-benli-fen-bilimleri-teach-oyku-benli-dist-1 | REASON: No available slot found
+scheduleGeneration.ts:1299 [MAIN-SKIP] SOSYAL BİLGİLER | 4C | blockLength=1 | taskId=cls-4c-sub-4c-oyku-benli-sosyal-bilgiler-teach-oyku-benli-dist-1 | REASON: No available slot found
+scheduleGeneration.ts:1299 [MAIN-SKIP] MATEMATİK | 4B | blockLength=1 | taskId=cls-4b-sub-4b-serkan-sahin-matematik-teach-serkan-sahin-dist-2 | REASON: No available slot found
+scheduleGeneration.ts:1299 [MAIN-SKIP] FEN BİLİMLERİ | 4B | blockLength=1 | taskId=cls-4b-sub-4b-serkan-sahin-fen-bilimleri-teach-serkan-sahin-dist-1 | REASON: No available slot found
+scheduleGeneration.ts:1299 [MAIN-SKIP] SOSYAL BİLGİLER | 4B | blockLength=1 | taskId=cls-4b-sub-4b-serkan-sahin-sosyal-bilgiler-teach-serkan-sahin-dist-1 | REASON: No available slot found
+scheduleGeneration.ts:1299 [MAIN-SKIP] MATEMATİK | 4A | blockLength=1 | taskId=cls-4a-sub-4a-ayse-senol-matematik-teach-ayse-senol-dist-2 | REASON: No available slot found
+scheduleGeneration.ts:1126 [MAIN-PLACE] FEN BİLİMLERİ | 4A | Perşembe | P8 | 1h | 0→1/2
+scheduleGeneration.ts:1299 [MAIN-SKIP] SOSYAL BİLGİLER | 4A | blockLength=1 | taskId=cls-4a-sub-4a-ayse-senol-sosyal-bilgiler-teach-ayse-senol-dist-1 | REASON: No available slot found
+scheduleGeneration.ts:1126 [MAIN-PLACE] MATEMATİK | 3B | Cuma | P4 | 1h | 0→1/2
+scheduleGeneration.ts:1126 [MAIN-PLACE] HAYAT BİLGİSİ | 3B | Perşembe | P8 | 1h | 0→1/2
+scheduleGeneration.ts:1299 [MAIN-SKIP] FEN BİLİMLERİ | 3B | blockLength=1 | taskId=cls-3b-sub-3b-berna-kafali-fen-bilimleri-teach-berna-kafali-dist-1 | REASON: No available slot found
+scheduleGeneration.ts:1126 [MAIN-PLACE] MATEMATİK | 3A | Salı | P6 | 1h | 0→1/2
+scheduleGeneration.ts:1299 [MAIN-SKIP] HAYAT BİLGİSİ | 3A | blockLength=1 | taskId=cls-3a-sub-3a-gamze-kalipci-yilmaz-hayat-bilgisi-teach-gamze-kalipci-yilmaz-dist-1 | REASON: No available slot found
+scheduleGeneration.ts:1299 [MAIN-SKIP] FEN BİLİMLERİ | 3A | blockLength=1 | taskId=cls-3a-sub-3a-gamze-kalipci-yilmaz-fen-bilimleri-teach-gamze-kalipci-yilmaz-dist-1 | REASON: No available slot found
+scheduleGeneration.ts:1299 [MAIN-SKIP] MATEMATİK | 2B | blockLength=1 | taskId=cls-2b-sub-2b-sevtap-karadayi-matematik-teach-sevtap-karadayi-dist-2 | REASON: No available slot found
+scheduleGeneration.ts:1126 [MAIN-PLACE] MATEMATİK | 2A | Çarşamba | P6 | 1h | 0→1/2
+scheduleGeneration.ts:1299 [MAIN-SKIP] MATEMATİK | 1C | blockLength=1 | taskId=cls-1c-sub-1c-mehmet-ali-turk-matematik-teach-mehmet-ali-turk-dist-2 | REASON: No available slot found
+scheduleGeneration.ts:1299 [MAIN-SKIP] MATEMATİK | 1B | blockLength=1 | taskId=cls-1b-sub-1b-damla-selinay-dogan-matematik-teach-damla-selinay-dogan-dist-2 | REASON: No available slot found
+scheduleGeneration.ts:1299 [MAIN-SKIP] MATEMATİK | 1A | blockLength=1 | taskId=cls-1a-sub-1a-ozge-yalcin-matematik-teach-ozge-yalcin-dist-2 | REASON: No available slot found
+scheduleGeneration.ts:2168 [FLEX-PLACE] MATEMATİK | 5B | Çarşamba | P7 | 1h | 0→1/2
+useGenerationLogs.ts:31 [GenerationLogs] Başarılı log kaydedildi: Object
+chunk-CJSRII5H.js?v=f7f92de4:521 Warning: validateDOMNesting(...): Whitespace text nodes cannot appear as a child of <colgroup>. Make sure you don't have any extra whitespace between tags on each line of your source code.
+    at colgroup
+    at table
+    at div
+    at SchedulePrintView (http://localhost:5173/src/components/UI/SchedulePrintView.tsx:21:3)
+    at div
+    at div
+    at div
+    at div
+    at div
+    at AllSchedules (http://localhost:5173/src/pages/AllSchedules.tsx:40:7)
+    at RenderedRoute (http://localhost:5173/node_modules/.vite/deps/react-router-dom.js?v=3bd00162:4130:5)
+    at Outlet (http://localhost:5173/node_modules/.vite/deps/react-router-dom.js?v=3bd00162:4536:26)
+    at div
+    at main
+    at div
+    at Layout (http://localhost:5173/src/components/Layout/Layout.tsx:23:20)
+    at RenderedRoute (http://localhost:5173/node_modules/.vite/deps/react-router-dom.js?v=3bd00162:4130:5)
+    at Routes (http://localhost:5173/node_modules/.vite/deps/react-router-dom.js?v=3bd00162:4600:5)
+    at Router (http://localhost:5173/node_modules/.vite/deps/react-router-dom.js?v=3bd00162:4543:15)
+    at BrowserRouter (http://localhost:5173/node_modules/.vite/deps/react-router-dom.js?v=3bd00162:5289:5)
+    at GlobalDataProvider (http://localhost:5173/src/hooks/useGlobalData.tsx:21:38)
+    at ToastProvider (http://localhost:5173/src/contexts/ToastContext.tsx:20:33)
+    at App (http://localhost:5173/src/App.tsx?t=1770100444562:74:29)
+printWarning @ chunk-CJSRII5H.js?v=f7f92de4:521
+error @ chunk-CJSRII5H.js?v=f7f92de4:505
+validateDOMNesting @ chunk-CJSRII5H.js?v=f7f92de4:8301
+createTextInstance @ chunk-CJSRII5H.js?v=f7f92de4:8422
+completeWork @ chunk-CJSRII5H.js?v=f7f92de4:16371
+completeUnitOfWork @ chunk-CJSRII5H.js?v=f7f92de4:19277
+performUnitOfWork @ chunk-CJSRII5H.js?v=f7f92de4:19259
+workLoopSync @ chunk-CJSRII5H.js?v=f7f92de4:19190
+renderRootSync @ chunk-CJSRII5H.js?v=f7f92de4:19169
+performConcurrentWorkOnRoot @ chunk-CJSRII5H.js?v=f7f92de4:18728
+workLoop @ chunk-CJSRII5H.js?v=f7f92de4:197
+flushWork @ chunk-CJSRII5H.js?v=f7f92de4:176
+performWorkUntilDeadline @ chunk-CJSRII5H.js?v=f7f92de4:384
+DataManagement.tsx:75 [DataManagement] generationLogs: Array(0) loading: true
+DataManagement.tsx:75 [DataManagement] generationLogs: Array(0) loading: true
+DataManagement.tsx:75 [DataManagement] generationLogs: Array(0) loading: true
+DataManagement.tsx:75 [DataManagement] generationLogs: Array(0) loading: true
+DataManagement.tsx:75 [DataManagement] generationLogs: Array(127) loading: false
+DataManagement.tsx:75 [DataManagement] generationLogs: Array(127) loading: false
+DataManagement.tsx:75 [DataManagement] generationLogs: Array(127) loading: false
+DataManagement.tsx:75 [DataManagement] generationLogs: Array(127) loading: false
+DataManagement.tsx:75 [DataManagement] generationLogs: Array(127) loading: false
+DataManagement.tsx:75 [DataManagement] generationLogs: Array(127) loading: false
+DataManagement.tsx:75 [DataManagement] generationLogs: Array(127) loading: false
+DataManagement.tsx:75 [DataManagement] generationLogs: Array(127) loading: false
+DataManagement.tsx:75 [DataManagement] generationLogs: Array(127) loading: false
+DataManagement.tsx:75 [DataManagement] generationLogs: Array(127) loading: false
+DataManagement.tsx:75 [DataManagement] generationLogs: Array(127) loading: false
+DataManagement.tsx:75 [DataManagement] generationLogs: Array(127) loading: false
+DataManagement.tsx:75 [DataManagement] generationLogs: Array(127) loading: false
+DataManagement.tsx:75 [DataManagement] generationLogs: Array(127) loading: false
